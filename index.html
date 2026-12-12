@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The India Dispatch — Independent Indian News &amp; Commercial Media Platform</title>
-  <meta name="description" content="The India Dispatch delivers daily breaking India news, Dalal Street business updates, technology, cricket, and transparent commercial advertising spaces." />
-  <meta name="keywords" content="India news, breaking news India, Indian business news, Nifty 50, Sensex, Indian technology news, cricket news, The India Dispatch" />
+  <meta name="description" content="The India Dispatch delivers daily breaking India news in English and Hindi (हिंदी समाचार), Dalal Street business updates, technology, cricket, and commercial advertising spaces." />
+  <meta name="keywords" content="India news, Hindi news, हिंदी न्यूज़, हिंदी समाचार, breaking news India, Indian business news, Nifty 50, Sensex, cricket news, The India Dispatch" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="https://om1904.github.io/the-india-dispatch/" />
   <meta property="og:type" content="website" />
@@ -30,7 +30,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -105,6 +105,7 @@
         <ul class="category-list" id="category-list">
           <li><button type="button" class="cat-btn active" data-category="All">Front Page</button></li>
           <li><button type="button" class="cat-btn" data-category="India">India</button></li>
+          <li><button type="button" class="cat-btn cat-btn-hindi" data-category="Hindi">हिंदी न्यूज़</button></li>
           <li><button type="button" class="cat-btn" data-category="World">World</button></li>
           <li><button type="button" class="cat-btn" data-category="Politics">Politics</button></li>
           <li><button type="button" class="cat-btn" data-category="Business">Business</button></li>
@@ -261,6 +262,7 @@
         <h5>Sections</h5>
         <ul class="footer-links" id="footer-sections">
           <li><button type="button" data-cat="India">India</button></li>
+          <li><button type="button" data-cat="Hindi">हिंदी न्यूज़ (Hindi)</button></li>
           <li><button type="button" data-cat="Business">Business &amp; Markets</button></li>
           <li><button type="button" data-cat="Technology">Technology</button></li>
           <li><button type="button" data-cat="Sports">Cricket &amp; Sports</button></li>
@@ -323,7 +325,6 @@
         </div>
 
         <div id="reader-content-bottom" class="reader-prose"></div>
-        <div id="reader-source-banner" class="reader-source-banner hidden"></div>
 
         <!-- READER COMMENTS -->
         <section class="comments-section">
@@ -466,6 +467,7 @@
             <label for="pub-category">Section</label>
             <select id="pub-category">
               <option value="India">India</option>
+              <option value="Hindi">हिंदी न्यूज़ (Hindi)</option>
               <option value="World">World</option>
               <option value="Politics">Politics</option>
               <option value="Business">Business</option>
