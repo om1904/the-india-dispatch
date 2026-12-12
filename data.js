@@ -505,7 +505,7 @@ window.DEFAULT_AD_CAMPAIGNS = {
     clicks: 425
   },
   "in-article": {
-    sponsor: "The India Dispatch Studio",
+    sponsor: "The VartaMandala Studio",
     badge: "SPONSORED",
     headline: "Place Your Brand Inside High-Attention Indian Journalism",
     copy: "Reach policy leaders, founders, and investors inside deep reads. Customize this slot live in Ad Studio.",
@@ -518,7 +518,7 @@ window.DEFAULT_AD_CAMPAIGNS = {
     clicks: 294
   },
   "sticky-footer": {
-    sponsor: "India Dispatch Ad Network",
+    sponsor: "VartaMandala Ad Network",
     badge: "ADVERTISEMENT",
     headline: "Launch your pan-India display or native ad campaign in 30 seconds — starting ₹150 CPM.",
     copy: "Self-serve IAB ad spaces with live preview, INR rate card, and click telemetry.",
