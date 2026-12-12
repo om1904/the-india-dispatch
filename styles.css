@@ -1993,3 +1993,22 @@ body.xray-mode .ad-xray-overlay {
 .cat-btn-hindi.active {
   color: var(--accent);
 }
+
+.hero-visual svg,
+.card-visual svg,
+.hero-visual img,
+.card-visual img {
+  pointer-events: none;
+}
+
+.meta-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.read-more-chip {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--accent);
+}
