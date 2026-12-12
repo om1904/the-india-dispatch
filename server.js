@@ -20,54 +20,90 @@ const MIME_TYPES = {
   ".ico": "image/x-icon"
 };
 
-// Live Google News (India) + Independent & Major Indian News RSS Feeds
+// Live Google News (All-India + Regions + Hindi) & Major Indian Newspapers RSS Feeds
 const NEWS_FEEDS = [
   {
     name: "Google News · India Top & Trending",
     sourceType: "Google News",
     defaultCategory: "India",
+    region: "All India",
     url: "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
     name: "Google News · Nation",
     sourceType: "Google News",
     defaultCategory: "India",
+    region: "All India",
     url: "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+    name: "Google News · North India (Delhi, UP, Bihar, Rajasthan, Punjab)",
+    sourceType: "Google News",
+    defaultCategory: "India",
+    region: "North",
+    url: "https://news.google.com/rss/search?q=Delhi+OR+Uttar+Pradesh+OR+Bihar+OR+Rajasthan+OR+Punjab+OR+Haryana&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+    name: "Google News · West India (Mumbai, Maharashtra, Gujarat, Goa)",
+    sourceType: "Google News",
+    defaultCategory: "India",
+    region: "West",
+    url: "https://news.google.com/rss/search?q=Mumbai+OR+Maharashtra+OR+Gujarat+OR+Pune+OR+Ahmedabad+OR+Goa&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+    name: "Google News · South India (Bengaluru, Chennai, Hyderabad, Kerala)",
+    sourceType: "Google News",
+    defaultCategory: "India",
+    region: "South",
+    url: "https://news.google.com/rss/search?q=Bengaluru+OR+Chennai+OR+Hyderabad+OR+Kerala+OR+Tamil+Nadu+OR+Karnataka&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+    name: "Google News · East & Northeast (Kolkata, Odisha, Assam, NE)",
+    sourceType: "Google News",
+    defaultCategory: "India",
+    region: "East & NE",
+    url: "https://news.google.com/rss/search?q=Kolkata+OR+West+Bengal+OR+Odisha+OR+Assam+OR+Jharkhand+OR+Northeast+India&hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
     name: "Google News · Business & Markets",
     sourceType: "Google News",
     defaultCategory: "Business",
+    region: "All India",
     url: "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
     name: "Google News · Technology",
     sourceType: "Google News",
     defaultCategory: "Technology",
+    region: "All India",
     url: "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
     name: "Google News · Cricket & Sports",
     sourceType: "Google News",
     defaultCategory: "Sports",
+    region: "All India",
     url: "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
     name: "Google News · Science",
     sourceType: "Google News",
     defaultCategory: "Science",
+    region: "All India",
     url: "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
     name: "Google News · World",
     sourceType: "Google News",
     defaultCategory: "World",
+    region: "All India",
     url: "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
     name: "Google News · हिंदी मुख्य समाचार",
     sourceType: "Google News",
     defaultCategory: "Hindi",
+    region: "All India",
     isHindi: true,
     url: "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi"
   },
@@ -75,45 +111,104 @@ const NEWS_FEEDS = [
     name: "Google News · हिंदी भारत",
     sourceType: "Google News",
     defaultCategory: "Hindi",
+    region: "All India",
     isHindi: true,
     url: "https://news.google.com/rss/headlines/section/topic/NATION?hl=hi&gl=IN&ceid=IN:hi"
+  },
+  {
+    name: "Google News · हिंदी राज्य समाचार",
+    sourceType: "Google News",
+    defaultCategory: "Hindi",
+    region: "North",
+    isHindi: true,
+    url: "https://news.google.com/rss/search?q=%E0%A4%A6%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80+OR+%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6+OR+%E0%A4%AC%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B0+OR+%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%A8+OR+%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0&hl=hi&gl=IN&ceid=IN:hi"
   },
   {
     name: "BBC News हिंदी",
     sourceType: "Indian Press",
     defaultCategory: "Hindi",
+    region: "All India",
     isHindi: true,
     url: "https://feeds.bbci.co.uk/hindi/rss.xml"
+  },
+  {
+    name: "Amar Ujala",
+    sourceType: "Indian Press",
+    defaultCategory: "Hindi",
+    region: "North",
+    isHindi: true,
+    url: "https://www.amarujala.com/rss/breaking-news.xml"
+  },
+  {
+    name: "Navbharat Times",
+    sourceType: "Indian Press",
+    defaultCategory: "Hindi",
+    region: "North",
+    isHindi: true,
+    url: "https://navbharattimes.indiatimes.com/rssfeedsdefault.cms"
+  },
+  {
+    name: "Times of India",
+    sourceType: "Indian Press",
+    defaultCategory: "India",
+    region: "All India",
+    url: "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms"
+  },
+  {
+    name: "Hindustan Times",
+    sourceType: "Indian Press",
+    defaultCategory: "India",
+    region: "North",
+    url: "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"
+  },
+  {
+    name: "The Hindu",
+    sourceType: "Indian Press",
+    defaultCategory: "India",
+    region: "South",
+    url: "https://www.thehindu.com/news/national/feeder/default.rss"
+  },
+  {
+    name: "The Indian Express",
+    sourceType: "Indian Press",
+    defaultCategory: "India",
+    region: "West",
+    url: "https://indianexpress.com/section/india/feed/"
+  },
+  {
+    name: "Economic Times",
+    sourceType: "Indian Press",
+    defaultCategory: "Business",
+    region: "West",
+    url: "https://economictimes.indiatimes.com/news/india/rssfeeds/81582957.cms"
+  },
+  {
+    name: "Mint",
+    sourceType: "Indian Press",
+    defaultCategory: "Business",
+    region: "All India",
+    url: "https://www.livemint.com/rss/news"
+  },
+  {
+    name: "Deccan Herald",
+    sourceType: "Indian Press",
+    defaultCategory: "India",
+    region: "South",
+    url: "https://www.deccanherald.com/rss/india.xml"
   },
   {
     name: "NDTV India",
     sourceType: "Indian Press",
     defaultCategory: "India",
+    region: "All India",
     url: "https://feeds.feedburner.com/ndtvnews-india-news"
   },
   {
-    name: "Newslaundry (Independent)",
+    name: "Newslaundry",
     sourceType: "Independent",
     defaultCategory: "Culture",
+    region: "All India",
     url: "https://www.newslaundry.com/stories.rss"
-  },
-  {
-    name: "The Hindu · National",
-    sourceType: "Indian Press",
-    defaultCategory: "India",
-    url: "https://www.thehindu.com/news/national/feeder/default.rss"
-  },
-  {
-    name: "The Indian Express · India",
-    sourceType: "Indian Press",
-    defaultCategory: "India",
-    url: "https://indianexpress.com/section/india/feed/"
-  },
-  {
-    name: "Mint · Business & Economy",
-    sourceType: "Indian Press",
-    defaultCategory: "Business",
-    url: "https://www.livemint.com/rss/news"
   }
 ];
 
@@ -252,13 +347,30 @@ function buildInHouseReport({ title, cleanDesc, category, isHindi }) {
   ];
 }
 
+function detectRegion(text, fallback = "All India") {
+  const t = String(text || "").toLowerCase();
+  if (/\b(delhi|noida|gurgaon|gurugram|lucknow|kanpur|varanasi|uttar pradesh|bihar|patna|jaipur|rajasthan|chandigarh|punjab|haryana|shimla|jammu|kashmir|uttarakhand)\b|दिल्ली|लखनऊ|पटना|जयपुर/.test(t)) {
+    return "North";
+  }
+  if (/\b(mumbai|pune|nagpur|maharashtra|ahmedabad|surat|vadodara|gujarat|goa|indore|bhopal|madhya pradesh)\b|मुंबई|महाराष्ट्र|गुजरात/.test(t)) {
+    return "West";
+  }
+  if (/\b(bengaluru|bangalore|karnataka|chennai|tamil nadu|hyderabad|telangana|andhra|kochi|kerala|mysuru)\b|बेंगलुरु|चेन्नई|हैदराबाद/.test(t)) {
+    return "South";
+  }
+  if (/\b(kolkata|west bengal|bhubaneswar|odisha|guwahati|assam|ranchi|jharkhand|northeast|manipur|sikkim|tripura)\b|कोलकाता|असम|ओडिशा/.test(t)) {
+    return "East & NE";
+  }
+  return fallback;
+}
+
 function parseFeedXML(xml, feedMeta) {
   const items = [];
   const rssMatches = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
   const atomMatches = rssMatches.length ? [] : xml.match(/<entry\b[\s\S]*?<\/entry>/gi) || [];
   const blocks = rssMatches.length ? rssMatches : atomMatches;
 
-  for (const block of blocks.slice(0, 14)) {
+  for (const block of blocks.slice(0, 12)) {
     let rawTitle = stripHtml(extractTag(block, "title"));
     if (!rawTitle) continue;
 
@@ -272,11 +384,16 @@ function parseFeedXML(xml, feedMeta) {
       stripHtml(extractTag(block, "published")) ||
       stripHtml(extractTag(block, "updated"));
 
+    let refOutlet = stripHtml(extractTag(block, "source"));
     if (feedMeta.sourceType === "Google News") {
       const dashIdx = rawTitle.lastIndexOf(" - ");
       if (dashIdx > 10) {
+        if (!refOutlet) refOutlet = rawTitle.slice(dashIdx + 3).trim();
         rawTitle = rawTitle.slice(0, dashIdx).trim();
       }
+    }
+    if (!refOutlet) {
+      refOutlet = feedMeta.name.split("·")[0].trim();
     }
 
     const isHindi = Boolean(feedMeta.isHindi) || /[\u0900-\u097F]/.test(rawTitle);
@@ -293,7 +410,7 @@ function parseFeedXML(xml, feedMeta) {
     if (!cleanDesc || cleanDesc.length < 24) {
       cleanDesc = isHindi
         ? `${rawTitle} से जुड़ा ताज़ा राष्ट्रीय और क्षेत्रीय विवरण द इंडिया डिस्पैच डेस्क पर पढ़ें।`
-        : `Developing report on ${rawTitle}, compiled by The India Dispatch News Desk.`;
+        : `Developing All-India report on ${rawTitle}, compiled by The India Dispatch News Desk.`;
     }
     if (cleanDesc.length > 240) {
       cleanDesc = cleanDesc.slice(0, 237).trimEnd() + "...";
@@ -306,6 +423,7 @@ function parseFeedXML(xml, feedMeta) {
       "";
 
     const category = isHindi ? "Hindi" : categorizeText(`${rawTitle} ${cleanDesc}`, feedMeta.defaultCategory);
+    const region = detectRegion(`${rawTitle} ${cleanDesc}`, feedMeta.region || "All India");
     const visual = CATEGORY_PALETTES[category] || CATEGORY_PALETTES.India;
     const timestamp = Number.isFinite(Date.parse(pubDateRaw)) ? Date.parse(pubDateRaw) : Date.now();
     const idHash = crypto.createHash("sha1").update(`${rawTitle}|${category}`).digest("hex").slice(0, 12);
@@ -313,19 +431,22 @@ function parseFeedXML(xml, feedMeta) {
     items.push({
       id: `live-${idHash}`,
       category,
+      region,
       title: rawTitle,
       deck: cleanDesc,
       author: isHindi ? "द इंडिया डिस्पैच हिंदी डेस्क" : "The India Dispatch Desk",
-      role: isHindi ? "हिंदी समाचार ब्यूरो" : `${category} Bureau`,
-      sourceName: isHindi ? "हिंदी डेस्क" : "India Dispatch Wire",
+      role: `${refOutlet} Reference · ${region}`,
+      sourceName: refOutlet,
       sourceType: feedMeta.sourceType,
+      refUrl: /^https?:\/\//i.test(link) ? link : "",
       imageUrl: /^https?:\/\//i.test(imageUrl) ? imageUrl : "",
       publishedAt: formatRelativeTime(timestamp),
       timestamp,
       readTime: "3 min read",
       isLiveFeed: true,
-      isBreaking: Date.now() - timestamp < 4 * 3600 * 1000,
-      views: Math.max(4200, Math.round(52000 - Math.min(45000, (Date.now() - timestamp) / 1500))),
+      isTrending: true,
+      isBreaking: Date.now() - timestamp < 6 * 3600 * 1000,
+      views: Math.max(8500, Math.round(72000 - Math.min(60000, (Date.now() - timestamp) / 1400))),
       palette: visual.palette,
       motif: visual.motif,
       paragraphs: buildInHouseReport({ title: rawTitle, cleanDesc, category, isHindi }),
@@ -358,7 +479,7 @@ function deduplicateArticles(list) {
 
 function extractTrendingTopics(articles) {
   const counts = new Map();
-  for (const art of articles.slice(0, 45)) {
+  for (const art of articles.slice(0, 90)) {
     const words = String(art.title || "").match(/\b[A-Z][a-zA-Z0-9-]{2,}\b/g) || [];
     for (const w of words) {
       const lower = w.toLowerCase();
@@ -368,31 +489,39 @@ function extractTrendingTopics(articles) {
   }
   return [...counts.entries()]
     .sort((a, b) => b[1] - a[1])
-    .slice(0, 10)
+    .slice(0, 16)
     .map(([topic, count]) => ({ topic, count }));
 }
 
 function assignPlacements(articles) {
-  // Sort newest first while ensuring a strong mix of English and Hindi stories
+  // Sort newest first, interleaving English All-India and Hindi stories on Front Page
   const sorted = [...articles].sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
-  const english = sorted.filter((a) => a.category !== "Hindi").slice(0, 44);
-  const hindi = sorted.filter((a) => a.category === "Hindi").slice(0, 16);
-  const combined = [...english, ...hindi].sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
+  const english = sorted.filter((a) => a.category !== "Hindi").slice(0, 75);
+  const hindi = sorted.filter((a) => a.category === "Hindi").slice(0, 30);
 
-  let heroAssigned = false;
-  let secondaryCount = 0;
-  return combined.map((art) => {
-    const isHero = !heroAssigned && art.category !== "Hindi";
-    if (isHero) heroAssigned = true;
-    const isSecondaryHero = !isHero && art.category !== "Hindi" && secondaryCount < 3;
-    if (isSecondaryHero) secondaryCount += 1;
-    return {
-      ...art,
-      publishedAt: formatRelativeTime(art.timestamp),
-      isHero,
-      isSecondaryHero
-    };
-  });
+  const interleaved = [];
+  let ei = 0;
+  let hi = 0;
+  while (ei < english.length || hi < hindi.length) {
+    if (ei < english.length) interleaved.push(english[ei++]);
+    if (ei < english.length) interleaved.push(english[ei++]);
+    if (hi < hindi.length) interleaved.push(hindi[hi++]);
+  }
+
+  // Front Page Hero: 1 English lead + 2 English + 1 Hindi secondary
+  let heroId = english[0]?.id || interleaved[0]?.id;
+  const secondaryIds = new Set(
+    [english[1]?.id, hindi[0]?.id, english[2]?.id].filter(Boolean)
+  );
+
+  return interleaved.map((art, index) => ({
+    ...art,
+    publishedAt: formatRelativeTime(art.timestamp),
+    isTrending: true,
+    trendRank: index + 1,
+    isHero: art.id === heroId,
+    isSecondaryHero: secondaryIds.has(art.id)
+  }));
 }
 
 // In-memory state + disk cache
