@@ -2,7 +2,7 @@
   "use strict";
 
   const STORAGE_KEYS = {
-    ARTICLES: "india_dispatch_articles_v2",
+    ARTICLES: "india_dispatch_articles_v3",
     ADS: "india_dispatch_ads_v1",
     SAVED: "india_dispatch_saved_v1",
     THEME: "india_dispatch_theme_v1"
@@ -16,6 +16,7 @@
     theme: localStorage.getItem(STORAGE_KEYS.THEME) || "light",
     category: "All",
     sourceFilter: "All",
+    regionFilter: "All",
     searchQuery: "",
     xrayMode: false,
     tickerIndex: 0,
@@ -75,6 +76,7 @@
     startBreakingTicker();
     trackInitialImpressions();
     initAutoNewsSync();
+    initAllIndiaWeather();
   }
 
   function renderLiveDate() {
@@ -103,9 +105,101 @@
     renderHero();
     renderFeed();
     renderOpinion();
+    renderNewspaperDirectory();
+    renderAllIndiaWeather();
     renderTrending();
     renderTickerHeadline();
     renderAllAdSlots();
+  }
+
+  // ========================================================
+  // ALL-INDIA LIVE WEATHER (OPEN-METEO)
+  // ========================================================
+  const INDIA_WEATHER_CITIES = [
+    { city: "New Delhi", region: "North", lat: 28.61, lon: 77.21, temp: 22, cond: "Clear" },
+    { city: "Mumbai", region: "West", lat: 19.08, lon: 72.88, temp: 29, cond: "Sunny" },
+    { city: "Bengaluru", region: "South", lat: 12.97, lon: 77.59, temp: 24, cond: "Partly Cloudy" },
+    { city: "Chennai", region: "South", lat: 13.08, lon: 80.27, temp: 28, cond: "Breezy" },
+    { city: "Kolkata", region: "East", lat: 22.57, lon: 88.36, temp: 25, cond: "Clear" },
+    { city: "Hyderabad", region: "South", lat: 17.38, lon: 78.49, temp: 26, cond: "Clear" },
+    { city: "Jaipur", region: "North", lat: 26.91, lon: 75.79, temp: 23, cond: "Sunny" },
+    { city: "Lucknow", region: "North", lat: 26.85, lon: 80.95, temp: 21, cond: "Clear" },
+    { city: "Ahmedabad", region: "West", lat: 23.02, lon: 72.57, temp: 27, cond: "Sunny" },
+    { city: "Patna", region: "East", lat: 25.59, lon: 85.14, temp: 22, cond: "Clear" },
+    { city: "Chandigarh", region: "North", lat: 30.73, lon: 76.78, temp: 19, cond: "Crisp" },
+    { city: "Guwahati", region: "Northeast", lat: 26.14, lon: 91.74, temp: 23, cond: "Mild" }
+  ];
+  let weatherTickerIdx = 0;
+
+  function wmoCodeLabel(code) {
+    if (code === 0) return "Clear Sky";
+    if (code <= 3) return "Partly Cloudy";
+    if (code <= 48) return "Mist / Fog";
+    if (code <= 67) return "Rain";
+    if (code <= 77) return "Snow";
+    if (code <= 82) return "Showers";
+    return "Thunderstorm";
+  }
+
+  function renderAllIndiaWeather() {
+    const grid = document.getElementById("all-india-weather-grid");
+    if (grid) {
+      grid.innerHTML = INDIA_WEATHER_CITIES.map(
+        (c) => `
+        <div class="weather-city-card">
+          <div class="weather-city-info">
+            <strong>${escapeHTML(c.city)}</strong>
+            <span>${escapeHTML(c.region)} India</span>
+          </div>
+          <div class="weather-city-temp">
+            <strong>${escapeHTML(String(c.temp))}°C</strong>
+            <span>${escapeHTML(c.cond)}</span>
+          </div>
+        </div>
+      `
+      ).join("");
+    }
+    const mastEl = document.getElementById("masthead-weather-live");
+    if (mastEl) {
+      const c = INDIA_WEATHER_CITIES[weatherTickerIdx % INDIA_WEATHER_CITIES.length];
+      mastEl.textContent = `${c.city} ${c.temp}°C · ${c.cond} · View All`;
+    }
+  }
+
+  async function initAllIndiaWeather() {
+    setInterval(() => {
+      weatherTickerIdx = (weatherTickerIdx + 1) % INDIA_WEATHER_CITIES.length;
+      const mastEl = document.getElementById("masthead-weather-live");
+      if (mastEl) {
+        const c = INDIA_WEATHER_CITIES[weatherTickerIdx];
+        mastEl.textContent = `${c.city} ${c.temp}°C · ${c.cond} · View All`;
+      }
+    }, 3500);
+
+    try {
+      const lats = INDIA_WEATHER_CITIES.map((c) => c.lat).join(",");
+      const lons = INDIA_WEATHER_CITIES.map((c) => c.lon).join(",");
+      const res = await fetch(
+        `https://api.open-meteo.com/v1/forecast?latitude=${lats}&longitude=${lons}&current=temperature_2m,weather_code&timezone=Asia%2FKolkata`
+      );
+      if (!res.ok) return;
+      const data = await res.json();
+      const list = Array.isArray(data) ? data : [data];
+      list.forEach((entry, i) => {
+        if (entry?.current && INDIA_WEATHER_CITIES[i]) {
+          INDIA_WEATHER_CITIES[i].temp = Math.round(entry.current.temperature_2m);
+          INDIA_WEATHER_CITIES[i].cond = wmoCodeLabel(entry.current.weather_code);
+        }
+      });
+      const meta = document.getElementById("weather-updated-meta");
+      if (meta) {
+        const nowStr = new Date().toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit" });
+        meta.textContent = `Live IMD / Open-Meteo Telemetry · Updated ${nowStr} IST`;
+      }
+      renderAllIndiaWeather();
+    } catch {
+      // Keep fallback city readings cleanly
+    }
   }
 
   // ========================================================
@@ -180,14 +274,16 @@
 
   async function fetchClientRssFallback() {
     const publicFeeds = [
-      { name: "Google News India", type: "Google News", cat: "India", url: "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en" },
-      { name: "Google News Hindi", type: "Google News", cat: "Hindi", isHindi: true, url: "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi" },
-      { name: "BBC News Hindi", type: "Indian Press", cat: "Hindi", isHindi: true, url: "https://feeds.bbci.co.uk/hindi/rss.xml" },
-      { name: "Google News Business", type: "Google News", cat: "Business", url: "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en" },
-      { name: "Google News Tech", type: "Google News", cat: "Technology", url: "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN:en" },
-      { name: "Google News Cricket & Sports", type: "Google News", cat: "Sports", url: "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-IN&gl=IN&ceid=IN:en" },
-      { name: "The Hindu", type: "Indian Press", cat: "India", url: "https://www.thehindu.com/news/national/feeder/default.rss" },
-      { name: "Mint", type: "Indian Press", cat: "Business", url: "https://www.livemint.com/rss/news" }
+      { name: "Google News India", type: "Google News", cat: "India", region: "All India", url: "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en" },
+      { name: "Google News North India", type: "Google News", cat: "India", region: "North", url: "https://news.google.com/rss/search?q=Delhi+OR+Uttar+Pradesh+OR+Bihar+OR+Rajasthan+OR+Punjab&hl=en-IN&gl=IN&ceid=IN:en" },
+      { name: "Google News West India", type: "Google News", cat: "India", region: "West", url: "https://news.google.com/rss/search?q=Mumbai+OR+Maharashtra+OR+Gujarat+OR+Pune&hl=en-IN&gl=IN&ceid=IN:en" },
+      { name: "Google News South India", type: "Google News", cat: "India", region: "South", url: "https://news.google.com/rss/search?q=Bengaluru+OR+Chennai+OR+Hyderabad+OR+Kerala&hl=en-IN&gl=IN&ceid=IN:en" },
+      { name: "Google News East & NE", type: "Google News", cat: "India", region: "East & NE", url: "https://news.google.com/rss/search?q=Kolkata+OR+Odisha+OR+Assam+OR+Northeast+India&hl=en-IN&gl=IN&ceid=IN:en" },
+      { name: "Google News Hindi", type: "Google News", cat: "Hindi", region: "All India", isHindi: true, url: "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi" },
+      { name: "BBC News Hindi", type: "Indian Press", cat: "Hindi", region: "All India", isHindi: true, url: "https://feeds.bbci.co.uk/hindi/rss.xml" },
+      { name: "Times of India", type: "Indian Press", cat: "India", region: "All India", url: "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms" },
+      { name: "The Hindu", type: "Indian Press", cat: "India", region: "South", url: "https://www.thehindu.com/news/national/feeder/default.rss" },
+      { name: "Mint", type: "Indian Press", cat: "Business", region: "All India", url: "https://www.livemint.com/rss/news" }
     ];
     const results = await Promise.allSettled(
       publicFeeds.map(async (f) => {
@@ -232,19 +328,22 @@
         articles.push({
           id: `web-${feed.type}-${articles.length}-${idx}`,
           category: cat,
+          region: feed.region || "All India",
           title: cleanTitle || item.title,
           deck: cleanDesc,
           author: isHindi ? "द इंडिया डिस्पैच हिंदी डेस्क" : "The India Dispatch Desk",
-          role: isHindi ? "हिंदी समाचार ब्यूरो" : `${cat} Bureau`,
-          sourceName: isHindi ? "हिंदी डेस्क" : "India Dispatch Wire",
+          role: `${feed.name} Reference · ${feed.region || "All India"}`,
+          sourceName: feed.name,
           sourceType: feed.type,
+          refUrl: item.link || "",
           imageUrl: item.thumbnail || "",
           publishedAt: "Today",
           timestamp: Number.isFinite(ts) ? ts : Date.now(),
           readTime: "3 min read",
           isLiveFeed: true,
+          isTrending: true,
           isBreaking: idx < 2,
-          views: 25000 - articles.length * 400,
+          views: 35000 - articles.length * 350,
           palette: palettes[cat] || palettes.India,
           motif: "grid",
           paragraphs: buildInHouseClientReport(cleanTitle || item.title, cleanDesc, cat, isHindi),
@@ -254,16 +353,22 @@
     });
     if (!articles.length) return null;
     articles.sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
-    let heroSet = false;
-    let secCount = 0;
-    articles.forEach((a) => {
-      if (!heroSet && a.category !== "Hindi") {
-        a.isHero = true;
-        heroSet = true;
-      } else if (a.category !== "Hindi" && secCount < 3) {
-        a.isSecondaryHero = true;
-        secCount += 1;
-      }
+    const eng = articles.filter((a) => a.category !== "Hindi");
+    const hin = articles.filter((a) => a.category === "Hindi");
+    const mixed = [];
+    let ei = 0;
+    let hi = 0;
+    while (ei < eng.length || hi < hin.length) {
+      if (ei < eng.length) mixed.push(eng[ei++]);
+      if (ei < eng.length) mixed.push(eng[ei++]);
+      if (hi < hin.length) mixed.push(hin[hi++]);
+    }
+    const heroId = eng[0]?.id || mixed[0]?.id;
+    const secIds = new Set([eng[1]?.id, hin[0]?.id, eng[2]?.id].filter(Boolean));
+    mixed.forEach((a, idx) => {
+      a.trendRank = idx + 1;
+      a.isHero = a.id === heroId;
+      a.isSecondaryHero = secIds.has(a.id);
     });
     const stop = new Set(["India", "Indian", "Today", "After", "Report", "Says", "Over", "From", "With", "Amid", "News"]);
     const counts = new Map();
@@ -274,7 +379,7 @@
     });
     const trendingTopics = [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([topic, count]) => ({ topic, count }));
     return {
-      articles,
+      articles: mixed,
       trendingTopics,
       meta: { lastUpdated: new Date().toISOString(), syncIntervalMinutes: state.syncMeta.syncIntervalMinutes || 15, activeSources }
     };
@@ -428,14 +533,18 @@
         state.sourceFilter === "All" ||
         art.sourceType === state.sourceFilter ||
         (!art.sourceType && state.sourceFilter === "All");
+      const matchesRegion =
+        state.regionFilter === "All" ||
+        (art.region || "All India") === state.regionFilter;
       const matchesSearch =
         !q ||
         art.title.toLowerCase().includes(q) ||
         art.deck.toLowerCase().includes(q) ||
         art.author.toLowerCase().includes(q) ||
         (art.sourceName || "").toLowerCase().includes(q) ||
+        (art.region || "").toLowerCase().includes(q) ||
         art.category.toLowerCase().includes(q);
-      return matchesCat && matchesSource && matchesSearch;
+      return matchesCat && matchesSource && matchesRegion && matchesSearch;
     });
   }
 
@@ -443,7 +552,10 @@
     const heroSection = document.getElementById("hero-section");
     const filterBar = document.getElementById("filter-status-bar");
     const isDefaultFrontPage =
-      state.category === "All" && state.sourceFilter === "All" && !state.searchQuery.trim();
+      state.category === "All" &&
+      state.sourceFilter === "All" &&
+      state.regionFilter === "All" &&
+      !state.searchQuery.trim();
 
     if (!isDefaultFrontPage) {
       heroSection.classList.add("hidden");
@@ -451,6 +563,7 @@
       const count = getFilteredArticles().length;
       const parts = [];
       if (state.category !== "All") parts.push(`Section: ${state.category}`);
+      if (state.regionFilter !== "All") parts.push(`Region: ${state.regionFilter}`);
       if (state.sourceFilter !== "All") parts.push(`Wire: ${state.sourceFilter}`);
       if (state.searchQuery.trim()) parts.push(`Search: "${state.searchQuery.trim()}"`);
       document.getElementById("filter-status-text").textContent = `${parts.join(" · ")} (${count} ${count === 1 ? "story" : "stories"})`;
@@ -494,9 +607,10 @@
         return `
           <article class="secondary-card" data-article-id="${art.id}">
             <div class="story-kicker">
-              ${art.isBreaking ? '<span class="live-pill">LIVE</span>' : ""}
+              ${art.isBreaking ? '<span class="live-pill">TRENDING</span>' : '<span class="trend-rank-pill">TRENDING #' + (art.trendRank || idx + 1) + '</span>'}
               <span>${escapeHTML(art.category)}</span>
-              ${art.sourceName ? `<span class="source-tag">${escapeHTML(art.sourceName)}</span>` : ""}
+              ${art.region && art.region !== "All India" ? `<span class="source-tag">${escapeHTML(art.region)}</span>` : ""}
+              ${art.sourceName ? `<span class="source-tag">Ref: ${escapeHTML(art.sourceName)}</span>` : ""}
             </div>
             <h3>${escapeHTML(art.title)}</h3>
             <p>${escapeHTML(art.deck)}</p>
@@ -518,7 +632,10 @@
   function renderFeed() {
     const grid = document.getElementById("news-feed-grid");
     const isDefaultFrontPage =
-      state.category === "All" && state.sourceFilter === "All" && !state.searchQuery.trim();
+      state.category === "All" &&
+      state.sourceFilter === "All" &&
+      state.regionFilter === "All" &&
+      !state.searchQuery.trim();
     let list = getFilteredArticles();
 
     if (isDefaultFrontPage) {
@@ -564,9 +681,10 @@
           </div>
           <div class="feed-card-body">
             <div class="story-kicker">
-              ${art.isBreaking ? '<span class="live-pill">LIVE</span>' : ""}
+              ${art.isBreaking ? '<span class="live-pill">TRENDING</span>' : '<span class="trend-rank-pill">TRENDING #' + (art.trendRank || idx + 1) + '</span>'}
               <span>${escapeHTML(art.category)}</span>
-              ${art.sourceName ? `<span class="source-tag">${escapeHTML(art.sourceName)}</span>` : ""}
+              ${art.region && art.region !== "All India" ? `<span class="source-tag">${escapeHTML(art.region)}</span>` : ""}
+              ${art.sourceName ? `<span class="source-tag">Ref: ${escapeHTML(art.sourceName)}</span>` : ""}
             </div>
             <h3>${escapeHTML(art.title)}</h3>
             <p>${escapeHTML(art.deck)}</p>
@@ -606,6 +724,20 @@
     `
       )
       .join("");
+  }
+
+  function renderNewspaperDirectory() {
+    const grid = document.getElementById("newspaper-directory-grid");
+    if (!grid || !Array.isArray(window.INDIAN_NEWSPAPERS)) return;
+    grid.innerHTML = window.INDIAN_NEWSPAPERS.map(
+      (paper) => `
+      <a class="directory-card" href="${escapeHTML(paper.url)}" target="_blank" rel="noopener noreferrer">
+        <strong>${escapeHTML(paper.name)} ↗</strong>
+        <span>${escapeHTML(paper.tag)}</span>
+        <em>${escapeHTML(paper.region)}</em>
+      </a>
+    `
+    ).join("");
   }
 
   function renderTrending() {
@@ -697,6 +829,21 @@
         .slice(splitIdx)
         .map((p) => `<p>${escapeHTML(p)}</p>`)
         .join("");
+    }
+
+    const refEl = document.getElementById("reader-reference-note");
+    if (refEl) {
+      const refName = art.sourceName || "India Dispatch Newsroom";
+      const refRegion = art.region || "All India";
+      if (art.refUrl && /^https?:\/\//i.test(art.refUrl)) {
+        refEl.innerHTML = `
+          <span><strong>Reference Attribution:</strong> Topic tracked across <strong>${escapeHTML(refName)}</strong> (${escapeHTML(refRegion)}) &amp; All-India wire.</span>
+          <a href="${escapeHTML(art.refUrl)}" target="_blank" rel="noopener noreferrer" class="text-link">Reference Link (${escapeHTML(refName)}) ↗</a>
+        `;
+      } else {
+        refEl.innerHTML = `<span><strong>Editorial Reference:</strong> ${escapeHTML(refName)} · Region: ${escapeHTML(refRegion)}</span>`;
+      }
+      refEl.classList.remove("hidden");
     }
 
     updateReaderFont();
@@ -1056,11 +1203,13 @@
   function resetFilters() {
     state.category = "All";
     state.sourceFilter = "All";
+    state.regionFilter = "All";
     state.searchQuery = "";
     document.getElementById("search-input").value = "";
     document.getElementById("clear-search-btn").classList.add("hidden");
     document.querySelectorAll(".cat-btn").forEach((b) => b.classList.toggle("active", b.dataset.category === "All"));
-    document.querySelectorAll(".source-pill").forEach((b) => b.classList.toggle("active", b.dataset.source === "All"));
+    document.querySelectorAll("#source-filter-pills .source-pill").forEach((b) => b.classList.toggle("active", b.dataset.source === "All"));
+    document.querySelectorAll("#region-filter-pills .source-pill").forEach((b) => b.classList.toggle("active", b.dataset.region === "All"));
     renderAll();
   }
 
@@ -1147,9 +1296,19 @@
       const btn = e.target.closest(".source-pill");
       if (!btn) return;
       state.sourceFilter = btn.dataset.source;
-      document.querySelectorAll(".source-pill").forEach((b) => b.classList.toggle("active", b === btn));
+      document.querySelectorAll("#source-filter-pills .source-pill").forEach((b) => b.classList.toggle("active", b === btn));
       renderAll();
     });
+    const regionPills = document.getElementById("region-filter-pills");
+    if (regionPills) {
+      regionPills.addEventListener("click", (e) => {
+        const btn = e.target.closest(".source-pill");
+        if (!btn) return;
+        state.regionFilter = btn.dataset.region;
+        document.querySelectorAll("#region-filter-pills .source-pill").forEach((b) => b.classList.toggle("active", b === btn));
+        renderAll();
+      });
+    }
     document.getElementById("trending-topics-list").addEventListener("click", (e) => {
       const chip = e.target.closest(".topic-chip");
       if (!chip) return;
@@ -1308,6 +1467,15 @@
       renderAllAdSlots();
       showToast("Restored default house ad");
     });
+
+    const exportAdsBtn = document.getElementById("export-ads-json-btn");
+    if (exportAdsBtn) {
+      exportAdsBtn.addEventListener("click", () => {
+        const snippet = `window.DEFAULT_AD_CAMPAIGNS = ${JSON.stringify(state.ads, null, 2)};`;
+        navigator.clipboard?.writeText(snippet).catch(() => {});
+        showToast("Copied DEFAULT_AD_CAMPAIGNS config — paste into data.js for all visitors!");
+      });
+    }
 
     // Saved & Publish Modals
     document.getElementById("open-saved-btn").addEventListener("click", openSavedDrawer);
