@@ -2,10 +2,10 @@
   "use strict";
 
   const STORAGE_KEYS = {
-    ARTICLES: "india_dispatch_articles_v3",
-    ADS: "india_dispatch_ads_v1",
-    SAVED: "india_dispatch_saved_v1",
-    THEME: "india_dispatch_theme_v1"
+    ARTICLES: "vartamandala_articles_v1",
+    ADS: "vartamandala_ads_v1",
+    SAVED: "vartamandala_saved_v1",
+    THEME: "vartamandala_theme_v1"
   };
 
   // Application State
@@ -261,14 +261,14 @@
     if (isHindi) {
       return [
         `नई दिल्ली / मुंबई — ${title}। ${cleanDesc}`,
-        `द इंडिया डिस्पैच हिंदी डेस्क के अनुसार, इस घटनाक्रम का सीधा प्रभाव संबंधित नीतिगत, आर्थिक और क्षेत्रीय प्राथमिकताओं पर पड़ रहा है। स्थानीय प्रशासन और विशेषज्ञ स्थिति की लगातार समीक्षा कर रहे हैं।`,
+        `द वार्तामंडला हिंदी डेस्क के अनुसार, इस घटनाक्रम का सीधा प्रभाव संबंधित नीतिगत, आर्थिक और क्षेत्रीय प्राथमिकताओं पर पड़ रहा है। स्थानीय प्रशासन और विशेषज्ञ स्थिति की लगातार समीक्षा कर रहे हैं।`,
         `इस विषय से जुड़े प्रमुख बिंदुओं में पारदर्शिता, समयबद्ध क्रियान्वयन और आम नागरिकों व बाजार पर पड़ने वाला प्रभाव शामिल है। आगे के चरणों पर हमारी संपादकीय टीम की नजर बनी हुई है।`
       ];
     }
     return [
       `NEW DELHI — ${cleanDesc}`,
-      `According to The India Dispatch editorial brief on "${title}", industry and policy observers across India are tracking key execution milestones and regional developments closely.`,
-      `The India Dispatch News Desk continues to monitor verified official updates and brings complete, self-contained reporting directly to readers on this platform.`
+      `According to The VartaMandala editorial brief on "${title}", industry and policy observers across India are tracking key execution milestones and regional developments closely.`,
+      `The VartaMandala News Desk continues to monitor verified official updates and brings complete, self-contained reporting directly to readers on this platform.`
     ];
   }
 
@@ -320,8 +320,8 @@
         if (cleanDesc.startsWith(cleanTitle)) cleanDesc = cleanDesc.slice(cleanTitle.length).trim();
         if (!cleanDesc || cleanDesc.length < 24) {
           cleanDesc = isHindi
-            ? `${cleanTitle} से जुड़ा ताज़ा समाचार विवरण द इंडिया डिस्पैच हिंदी डेस्क पर पढ़ें।`
-            : `Developing report on ${cleanTitle}, compiled by The India Dispatch News Desk.`;
+            ? `${cleanTitle} से जुड़ा ताज़ा समाचार विवरण द वार्तामंडला हिंदी डेस्क पर पढ़ें।`
+            : `Developing report on ${cleanTitle}, compiled by The VartaMandala News Desk.`;
         }
         cleanDesc = cleanDesc.slice(0, 235);
         const ts = item.pubDate ? Date.parse(item.pubDate) : Date.now();
@@ -331,7 +331,7 @@
           region: feed.region || "All India",
           title: cleanTitle || item.title,
           deck: cleanDesc,
-          author: isHindi ? "द इंडिया डिस्पैच हिंदी डेस्क" : "The India Dispatch Desk",
+          author: isHindi ? "द वार्तामंडला हिंदी डेस्क" : "The VartaMandala Desk",
           role: `${feed.name} Reference · ${feed.region || "All India"}`,
           sourceName: feed.name,
           sourceType: feed.type,
@@ -812,7 +812,7 @@
     if (titleEl) titleEl.textContent = art.title;
     if (deckEl) deckEl.textContent = art.deck || "";
     if (metaEl) {
-      metaEl.innerHTML = `By <strong>${escapeHTML(art.author || "The India Dispatch Desk")}</strong> (${escapeHTML(art.role || "Staff Bureau")}) · ${escapeHTML(art.publishedAt || "Today")} · ${escapeHTML(art.readTime || "3 min read")}`;
+      metaEl.innerHTML = `By <strong>${escapeHTML(art.author || "The VartaMandala Desk")}</strong> (${escapeHTML(art.role || "Staff Bureau")}) · ${escapeHTML(art.publishedAt || "Today")} · ${escapeHTML(art.readTime || "3 min read")}`;
     }
     if (visualEl) visualEl.innerHTML = renderArticleVisual(art);
 
@@ -833,7 +833,7 @@
 
     const refEl = document.getElementById("reader-reference-note");
     if (refEl) {
-      const refName = art.sourceName || "India Dispatch Newsroom";
+      const refName = art.sourceName || "VartaMandala Newsroom";
       const refRegion = art.region || "All India";
       if (art.refUrl && /^https?:\/\//i.test(art.refUrl)) {
         refEl.innerHTML = `
