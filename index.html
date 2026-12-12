@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
   <!-- TOP UTILITY BAR -->
@@ -80,10 +80,15 @@
   <header class="masthead">
     <div class="container masthead-inner">
       <div class="masthead-left hide-md">
-        <div class="weather-badge">
-          <span class="weather-temp">26°C · Clear</span>
-          <span class="weather-city">New Delhi · Mumbai · Bengaluru</span>
-        </div>
+        <a href="#all-india-weather-section" class="all-india-badge" title="View All-India Live Weather">
+          <span class="all-india-flagbar" aria-hidden="true">
+            <span class="f-saffron"></span><span class="f-white"></span><span class="f-green"></span>
+          </span>
+          <span class="all-india-meta">
+            <strong class="all-india-title">ALL INDIA</strong>
+            <span class="all-india-sub" id="masthead-weather-live">28 States · 8 UTs · Live Weather</span>
+          </span>
+        </a>
       </div>
 
       <div class="masthead-brand">
@@ -156,12 +161,22 @@
       <div class="source-filter-pills" id="source-filter-pills">
         <button type="button" class="source-pill active" data-source="All">All Wires</button>
         <button type="button" class="source-pill" data-source="Google News">Google News</button>
-        <button type="button" class="source-pill" data-source="Independent">Independent</button>
         <button type="button" class="source-pill" data-source="Indian Press">Indian Press</button>
+        <button type="button" class="source-pill" data-source="Independent">Independent</button>
+      </div>
+    </div>
+    <div class="container region-filter-row">
+      <span class="topics-heading">All-India Regions:</span>
+      <div class="region-pills" id="region-filter-pills">
+        <button type="button" class="source-pill active" data-region="All">All India</button>
+        <button type="button" class="source-pill" data-region="North">North (Delhi/UP/Bihar/Raj)</button>
+        <button type="button" class="source-pill" data-region="West">West (MH/GJ/MP/Goa)</button>
+        <button type="button" class="source-pill" data-region="South">South (KA/TN/TG/KL)</button>
+        <button type="button" class="source-pill" data-region="East & NE">East &amp; Northeast</button>
       </div>
     </div>
     <div class="container trending-topics-row">
-      <span class="topics-heading">Trending Today:</span>
+      <span class="topics-heading">Trending Across India:</span>
       <div id="trending-topics-list" class="trending-topics-list"></div>
     </div>
   </section>
@@ -203,6 +218,24 @@
           <span class="section-meta">Independent Perspectives</span>
         </div>
         <div id="opinion-grid" class="opinion-grid"></div>
+      </section>
+
+      <!-- INDIAN NEWSPAPERS & OFFICIAL REFERENCES DIRECTORY -->
+      <section id="newspaper-directory" class="directory-section" aria-label="Indian Newspapers and References">
+        <div class="section-header">
+          <h2 class="section-title">Indian Newspapers &amp; Official References</h2>
+          <span class="section-meta">National, Hindi, Business &amp; Regional Press</span>
+        </div>
+        <div id="newspaper-directory-grid" class="directory-grid"></div>
+      </section>
+
+      <!-- ALL-INDIA LIVE WEATHER -->
+      <section id="all-india-weather-section" class="weather-india-section" aria-label="All-India Live Weather">
+        <div class="section-header">
+          <h2 class="section-title">All-India Live Weather</h2>
+          <span class="section-meta" id="weather-updated-meta">North · West · South · East &amp; Northeast</span>
+        </div>
+        <div id="all-india-weather-grid" class="weather-india-grid"></div>
       </section>
     </div>
 
@@ -325,6 +358,7 @@
         </div>
 
         <div id="reader-content-bottom" class="reader-prose"></div>
+        <div id="reader-reference-note" class="reader-reference-note hidden"></div>
 
         <!-- READER COMMENTS -->
         <section class="comments-section">
@@ -422,6 +456,7 @@
             <div class="studio-form-actions">
               <button type="submit" class="btn btn-primary">Publish to Live Slot</button>
               <button type="button" id="restore-slot-default-btn" class="btn btn-outline">Restore House Ad</button>
+              <button type="button" id="export-ads-json-btn" class="btn btn-outline">Copy Ad Config</button>
             </div>
           </form>
 
@@ -525,7 +560,7 @@
   <!-- TOAST NOTIFICATION -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="data.js?v=4"></script>
-  <script src="app.js?v=4"></script>
+  <script src="data.js?v=6"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>
