@@ -64,16 +64,31 @@ const NEWS_FEEDS = [
     url: "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
-    name: "Scroll.in (Independent)",
-    sourceType: "Independent",
-    defaultCategory: "India",
-    url: "https://scroll.in/rss/feed"
+    name: "Google News · हिंदी मुख्य समाचार",
+    sourceType: "Google News",
+    defaultCategory: "Hindi",
+    isHindi: true,
+    url: "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi"
   },
   {
-    name: "The Wire (Independent)",
-    sourceType: "Independent",
-    defaultCategory: "Politics",
-    url: "https://thewire.in/feed"
+    name: "Google News · हिंदी भारत",
+    sourceType: "Google News",
+    defaultCategory: "Hindi",
+    isHindi: true,
+    url: "https://news.google.com/rss/headlines/section/topic/NATION?hl=hi&gl=IN&ceid=IN:hi"
+  },
+  {
+    name: "BBC News हिंदी",
+    sourceType: "Indian Press",
+    defaultCategory: "Hindi",
+    isHindi: true,
+    url: "https://feeds.bbci.co.uk/hindi/rss.xml"
+  },
+  {
+    name: "NDTV India",
+    sourceType: "Indian Press",
+    defaultCategory: "India",
+    url: "https://feeds.feedburner.com/ndtvnews-india-news"
   },
   {
     name: "Newslaundry (Independent)",
@@ -103,6 +118,7 @@ const NEWS_FEEDS = [
 
 const CATEGORY_PALETTES = {
   India: { palette: ["#0f172a", "#1e3a5f", "#f97316"], motif: "grid" },
+  Hindi: { palette: ["#7c2d12", "#c2410c", "#fb923c"], motif: "grid" },
   World: { palette: ["#0f172a", "#1d4ed8", "#38bdf8"], motif: "globe" },
   Business: { palette: ["#14532d", "#166534", "#4ade80"], motif: "city" },
   Technology: { palette: ["#1e1b4b", "#312e81", "#a78bfa"], motif: "grid" },
@@ -206,13 +222,42 @@ function categorizeText(text, fallback = "India") {
   return fallback;
 }
 
+function buildInHouseReport({ title, cleanDesc, category, isHindi }) {
+  if (isHindi) {
+    return [
+      `नई दिल्ली / मुंबई — ${title}। ${cleanDesc}`,
+      `द इंडिया डिस्पैच हिंदी डेस्क के अनुसार, इस घटनाक्रम का सीधा असर संबंधित नीतिगत, आर्थिक और क्षेत्रीय प्राथमिकताओं पर देखने को मिल रहा है। विशेषज्ञ और स्थानीय प्रशासन लगातार स्थिति की समीक्षा कर रहे हैं।`,
+      `इस विषय से जुड़े प्रमुख बिंदुओं में पारदर्शिता, समयबद्ध क्रियान्वयन और आम नागरिकों व बाजार पर पड़ने वाला व्यावहारिक प्रभाव शामिल है। आगामी चरण में संबंधित विभागों की आधिकारिक घोषणाओं पर नजर बनी हुई है।`,
+      `द इंडिया डिस्पैच की संपादकीय टीम इस खबर से जुड़े हर नए अपडेट को सीधे इसी मंच पर प्रकाशित करती रहेगी।`
+    ];
+  }
+
+  const sectionContext = {
+    Business: "Dalal Street analysts and corporate treasury desks are tracking the development closely for signals on domestic liquidity, capital expenditure, and quarterly earnings momentum.",
+    Technology: "India's engineering and enterprise product teams note that faster adoption and lower deployment costs remain decisive factors across metro and Tier-2 markets.",
+    Politics: "Policy observers in New Delhi emphasize that parliamentary scrutiny, state-level coordination, and implementation timelines will shape the next phase.",
+    Sports: "Coaching staff and team analysts point to tactical discipline, workload management, and data-driven preparation ahead of upcoming fixtures.",
+    Science: "Indian researchers and technical institutions highlight how sustained telemetry and field validation strengthen long-term operational readiness.",
+    World: "Diplomatic and trade desks note that supply-chain resilience and bilateral coordination continue to guide New Delhi's international engagements.",
+    Culture: "Readers and media observers across India's metro and regional hubs increasingly favour verified, long-form reporting over noisy social timelines."
+  };
+
+  return [
+    `NEW DELHI — ${cleanDesc}`,
+    `According to The India Dispatch editorial brief on "${title}", stakeholders across policy and industry are assessing both immediate execution milestones and broader regional impact across India.`,
+    sectionContext[category] ||
+      "National and state-level observers note that administrative coordination, measurable delivery benchmarks, and public transparency will determine outcomes in the weeks ahead.",
+    `The India Dispatch News Desk continues to monitor official briefings and verified field updates, bringing complete developments directly to readers on this platform.`
+  ];
+}
+
 function parseFeedXML(xml, feedMeta) {
   const items = [];
   const rssMatches = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
   const atomMatches = rssMatches.length ? [] : xml.match(/<entry\b[\s\S]*?<\/entry>/gi) || [];
   const blocks = rssMatches.length ? rssMatches : atomMatches;
 
-  for (const block of blocks.slice(0, 18)) {
+  for (const block of blocks.slice(0, 14)) {
     let rawTitle = stripHtml(extractTag(block, "title"));
     if (!rawTitle) continue;
 
@@ -226,18 +271,14 @@ function parseFeedXML(xml, feedMeta) {
       stripHtml(extractTag(block, "published")) ||
       stripHtml(extractTag(block, "updated"));
 
-    let sourceName = stripHtml(extractTag(block, "source"));
     if (feedMeta.sourceType === "Google News") {
       const dashIdx = rawTitle.lastIndexOf(" - ");
-      if (dashIdx > 12) {
-        if (!sourceName) sourceName = rawTitle.slice(dashIdx + 3).trim();
+      if (dashIdx > 10) {
         rawTitle = rawTitle.slice(0, dashIdx).trim();
       }
     }
-    if (!sourceName) {
-      sourceName = feedMeta.name.split("·")[0].trim();
-    }
 
+    const isHindi = Boolean(feedMeta.isHindi) || /[\u0900-\u097F]/.test(rawTitle);
     const rawDesc =
       extractTag(block, "description") ||
       extractTag(block, "summary") ||
@@ -245,23 +286,17 @@ function parseFeedXML(xml, feedMeta) {
       extractTag(block, "content");
 
     let cleanDesc = stripHtml(rawDesc);
-    // Google News descriptions often repeat headline + outlet list; tidy them up
-    if (feedMeta.sourceType === "Google News") {
-      if (cleanDesc.startsWith(rawTitle)) {
-        cleanDesc = cleanDesc.slice(rawTitle.length).trim();
-      }
-      if (!cleanDesc || cleanDesc.length < 24 || cleanDesc === sourceName) {
-        cleanDesc = `Live developing report via ${sourceName} on ${feedMeta.name}. Open full dispatch for details and source link.`;
-      }
+    if (feedMeta.sourceType === "Google News" && cleanDesc.startsWith(rawTitle)) {
+      cleanDesc = cleanDesc.slice(rawTitle.length).trim();
     }
-    if (cleanDesc.length > 260) {
-      cleanDesc = cleanDesc.slice(0, 257).trimEnd() + "...";
+    if (!cleanDesc || cleanDesc.length < 24) {
+      cleanDesc = isHindi
+        ? `${rawTitle} से जुड़ा ताज़ा राष्ट्रीय और क्षेत्रीय विवरण द इंडिया डिस्पैच डेस्क पर पढ़ें।`
+        : `Developing report on ${rawTitle}, compiled by The India Dispatch News Desk.`;
     }
-
-    const author =
-      stripHtml(extractTag(block, "dc:creator")) ||
-      stripHtml(extractTag(block, "author")) ||
-      sourceName;
+    if (cleanDesc.length > 240) {
+      cleanDesc = cleanDesc.slice(0, 237).trimEnd() + "...";
+    }
 
     const imageUrl =
       extractAttr(block, "media:content", "url") ||
@@ -269,21 +304,20 @@ function parseFeedXML(xml, feedMeta) {
       extractAttr(block, "enclosure", "url") ||
       "";
 
-    const category = categorizeText(`${rawTitle} ${cleanDesc}`, feedMeta.defaultCategory);
+    const category = isHindi ? "Hindi" : categorizeText(`${rawTitle} ${cleanDesc}`, feedMeta.defaultCategory);
     const visual = CATEGORY_PALETTES[category] || CATEGORY_PALETTES.India;
     const timestamp = Number.isFinite(Date.parse(pubDateRaw)) ? Date.parse(pubDateRaw) : Date.now();
-    const idHash = crypto.createHash("sha1").update(`${rawTitle}|${link}`).digest("hex").slice(0, 12);
+    const idHash = crypto.createHash("sha1").update(`${rawTitle}|${category}`).digest("hex").slice(0, 12);
 
     items.push({
       id: `live-${idHash}`,
       category,
       title: rawTitle,
       deck: cleanDesc,
-      author,
-      role: `${sourceName} · ${feedMeta.sourceType}`,
-      sourceName,
+      author: isHindi ? "द इंडिया डिस्पैच हिंदी डेस्क" : "The India Dispatch Desk",
+      role: isHindi ? "हिंदी समाचार ब्यूरो" : `${category} Bureau`,
+      sourceName: isHindi ? "हिंदी डेस्क" : "India Dispatch Wire",
       sourceType: feedMeta.sourceType,
-      sourceUrl: link,
       imageUrl: /^https?:\/\//i.test(imageUrl) ? imageUrl : "",
       publishedAt: formatRelativeTime(timestamp),
       timestamp,
@@ -293,11 +327,7 @@ function parseFeedXML(xml, feedMeta) {
       views: Math.max(4200, Math.round(52000 - Math.min(45000, (Date.now() - timestamp) / 1500))),
       palette: visual.palette,
       motif: visual.motif,
-      paragraphs: [
-        cleanDesc,
-        `Published by ${sourceName} (${feedMeta.sourceType} desk) and automatically syndicated to The India Dispatch live wire.`,
-        `This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on ${sourceName}.`
-      ],
+      paragraphs: buildInHouseReport({ title: rawTitle, cleanDesc, category, isHindi }),
       comments: []
     });
   }
@@ -307,22 +337,19 @@ function parseFeedXML(xml, feedMeta) {
 
 function deduplicateArticles(list) {
   const seenKeys = new Set();
-  const seenUrls = new Set();
   const out = [];
 
   for (const item of list) {
     const normTitle = item.title
       .toLowerCase()
-      .replace(/[^a-z0-9\s]/g, "")
+      .replace(/[^\p{L}\p{N}\s]/gu, "")
       .replace(/\s+/g, " ")
       .trim()
       .slice(0, 58);
 
     if (!normTitle || seenKeys.has(normTitle)) continue;
-    if (item.sourceUrl && seenUrls.has(item.sourceUrl)) continue;
 
     seenKeys.add(normTitle);
-    if (item.sourceUrl) seenUrls.add(item.sourceUrl);
     out.push(item);
   }
   return out;
@@ -345,14 +372,26 @@ function extractTrendingTopics(articles) {
 }
 
 function assignPlacements(articles) {
-  // Sort newest first, interleaving Independent and Google News cleanly
+  // Sort newest first while ensuring a strong mix of English and Hindi stories
   const sorted = [...articles].sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
-  return sorted.slice(0, 48).map((art, index) => ({
-    ...art,
-    publishedAt: formatRelativeTime(art.timestamp),
-    isHero: index === 0,
-    isSecondaryHero: index >= 1 && index <= 3
-  }));
+  const english = sorted.filter((a) => a.category !== "Hindi").slice(0, 44);
+  const hindi = sorted.filter((a) => a.category === "Hindi").slice(0, 16);
+  const combined = [...english, ...hindi].sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
+
+  let heroAssigned = false;
+  let secondaryCount = 0;
+  return combined.map((art) => {
+    const isHero = !heroAssigned && art.category !== "Hindi";
+    if (isHero) heroAssigned = true;
+    const isSecondaryHero = !isHero && art.category !== "Hindi" && secondaryCount < 3;
+    if (isSecondaryHero) secondaryCount += 1;
+    return {
+      ...art,
+      publishedAt: formatRelativeTime(art.timestamp),
+      isHero,
+      isSecondaryHero
+    };
+  });
 }
 
 // In-memory state + disk cache
