@@ -322,9 +322,9 @@ function buildInHouseReport({ title, cleanDesc, category, isHindi }) {
   if (isHindi) {
     return [
       `नई दिल्ली / मुंबई — ${title}। ${cleanDesc}`,
-      `द इंडिया डिस्पैच हिंदी डेस्क के अनुसार, इस घटनाक्रम का सीधा असर संबंधित नीतिगत, आर्थिक और क्षेत्रीय प्राथमिकताओं पर देखने को मिल रहा है। विशेषज्ञ और स्थानीय प्रशासन लगातार स्थिति की समीक्षा कर रहे हैं।`,
+      `द वार्तामंडला हिंदी डेस्क के अनुसार, इस घटनाक्रम का सीधा असर संबंधित नीतिगत, आर्थिक और क्षेत्रीय प्राथमिकताओं पर देखने को मिल रहा है। विशेषज्ञ और स्थानीय प्रशासन लगातार स्थिति की समीक्षा कर रहे हैं।`,
       `इस विषय से जुड़े प्रमुख बिंदुओं में पारदर्शिता, समयबद्ध क्रियान्वयन और आम नागरिकों व बाजार पर पड़ने वाला व्यावहारिक प्रभाव शामिल है। आगामी चरण में संबंधित विभागों की आधिकारिक घोषणाओं पर नजर बनी हुई है।`,
-      `द इंडिया डिस्पैच की संपादकीय टीम इस खबर से जुड़े हर नए अपडेट को सीधे इसी मंच पर प्रकाशित करती रहेगी।`
+      `द वार्तामंडला की संपादकीय टीम इस खबर से जुड़े हर नए अपडेट को सीधे इसी मंच पर प्रकाशित करती रहेगी।`
     ];
   }
 
@@ -340,10 +340,10 @@ function buildInHouseReport({ title, cleanDesc, category, isHindi }) {
 
   return [
     `NEW DELHI — ${cleanDesc}`,
-    `According to The India Dispatch editorial brief on "${title}", stakeholders across policy and industry are assessing both immediate execution milestones and broader regional impact across India.`,
+    `According to The VartaMandala editorial brief on "${title}", stakeholders across policy and industry are assessing both immediate execution milestones and broader regional impact across India.`,
     sectionContext[category] ||
       "National and state-level observers note that administrative coordination, measurable delivery benchmarks, and public transparency will determine outcomes in the weeks ahead.",
-    `The India Dispatch News Desk continues to monitor official briefings and verified field updates, bringing complete developments directly to readers on this platform.`
+    `The VartaMandala News Desk continues to monitor official briefings and verified field updates, bringing complete developments directly to readers on this platform.`
   ];
 }
 
@@ -409,8 +409,8 @@ function parseFeedXML(xml, feedMeta) {
     }
     if (!cleanDesc || cleanDesc.length < 24) {
       cleanDesc = isHindi
-        ? `${rawTitle} से जुड़ा ताज़ा राष्ट्रीय और क्षेत्रीय विवरण द इंडिया डिस्पैच डेस्क पर पढ़ें।`
-        : `Developing All-India report on ${rawTitle}, compiled by The India Dispatch News Desk.`;
+        ? `${rawTitle} से जुड़ा ताज़ा राष्ट्रीय और क्षेत्रीय विवरण द वार्तामंडला डेस्क पर पढ़ें।`
+        : `Developing All-India report on ${rawTitle}, compiled by The VartaMandala News Desk.`;
     }
     if (cleanDesc.length > 240) {
       cleanDesc = cleanDesc.slice(0, 237).trimEnd() + "...";
@@ -434,7 +434,7 @@ function parseFeedXML(xml, feedMeta) {
       region,
       title: rawTitle,
       deck: cleanDesc,
-      author: isHindi ? "द इंडिया डिस्पैच हिंदी डेस्क" : "The India Dispatch Desk",
+      author: isHindi ? "द वार्तामंडला हिंदी डेस्क" : "The VartaMandala Desk",
       role: `${refOutlet} Reference · ${region}`,
       sourceName: refOutlet,
       sourceType: feedMeta.sourceType,
@@ -783,7 +783,7 @@ if (require.main === module) {
   });
 
   server.listen(PORT, "127.0.0.1", () => {
-    console.log(`The India Dispatch Auto-News Server running at http://127.0.0.1:${PORT}`);
+    console.log(`The VartaMandala Auto-News Server running at http://127.0.0.1:${PORT}`);
     console.log(`Auto-sync interval: every ${syncState.syncIntervalMinutes} minute(s) from Google News India & Independent Indian feeds.`);
     runNewsSync("startup").catch(() => {});
   });
