@@ -1,0 +1,1703 @@
+{
+  "ok": true,
+  "lastUpdated": "2026-12-12T07:10:41.886Z",
+  "activeSources": [
+    {
+      "name": "Google News · India Top & Trending",
+      "sourceType": "Google News",
+      "count": 18
+    },
+    {
+      "name": "Google News · Nation",
+      "sourceType": "Google News",
+      "count": 18
+    },
+    {
+      "name": "Google News · Business & Markets",
+      "sourceType": "Google News",
+      "count": 18
+    },
+    {
+      "name": "Google News · Technology",
+      "sourceType": "Google News",
+      "count": 18
+    },
+    {
+      "name": "Google News · Cricket & Sports",
+      "sourceType": "Google News",
+      "count": 18
+    },
+    {
+      "name": "Google News · Science",
+      "sourceType": "Google News",
+      "count": 18
+    },
+    {
+      "name": "Google News · World",
+      "sourceType": "Google News",
+      "count": 18
+    },
+    {
+      "name": "Newslaundry (Independent)",
+      "sourceType": "Independent",
+      "count": 2
+    },
+    {
+      "name": "The Hindu · National",
+      "sourceType": "Indian Press",
+      "count": 18
+    },
+    {
+      "name": "The Indian Express · India",
+      "sourceType": "Indian Press",
+      "count": 18
+    },
+    {
+      "name": "Mint · Business & Economy",
+      "sourceType": "Indian Press",
+      "count": 18
+    }
+  ],
+  "trendingTopics": [
+    {
+      "topic": "Modi",
+      "count": 5
+    },
+    {
+      "topic": "India-Canada",
+      "count": 3
+    },
+    {
+      "topic": "Air",
+      "count": 2
+    },
+    {
+      "topic": "Two",
+      "count": 2
+    },
+    {
+      "topic": "Instagram",
+      "count": 2
+    },
+    {
+      "topic": "Wayanad",
+      "count": 2
+    },
+    {
+      "topic": "Literature",
+      "count": 2
+    },
+    {
+      "topic": "Festival",
+      "count": 2
+    },
+    {
+      "topic": "Police",
+      "count": 2
+    },
+    {
+      "topic": "LIVE",
+      "count": 2
+    }
+  ],
+  "articles": [
+    {
+      "id": "live-9afa8aaf8365",
+      "category": "India",
+      "title": "IAF cadets of 218th course earn wings at Dundigal’s Air Force Academy",
+      "deck": "Sri Lankan Air Force chief reviewed the Combined Graduation Parade featuring aerial displays by Sarang and Suryakiran teams",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/national/telangana/iaf-cadets-of-218th-course-earn-wings-at-dundigals-air-force-academy/article71806997.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/fat8pz/article71807058.ece/alternates/LANDSCAPE_1200/_DSC4212.JPG",
+      "publishedAt": "12 mins ago",
+      "timestamp": 1797058727000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 51524,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "Sri Lankan Air Force chief reviewed the Combined Graduation Parade featuring aerial displays by Sarang and Suryakiran teams",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": true,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-0d3fe9a31571",
+      "category": "India",
+      "title": "Two more held over Park Circus violence; police take six accused for crime reconstruction",
+      "deck": "",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/cities/kolkata/two-more-held-over-park-circus-violence-police-take-six-accused-for-crime-reconstruction/article71804405.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/3qgjl8/article71807097.ece/alternates/LANDSCAPE_1200/20261211287L.jpg",
+      "publishedAt": "15 mins ago",
+      "timestamp": 1797058559000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 51412,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": true
+    },
+    {
+      "id": "live-11e1b38e05b8",
+      "category": "India",
+      "title": "Unlicensed pharmacy raided in Hafeezpet, medicines worth ₹10,000 seized",
+      "deck": "TG SAFE officials find 21 varieties of medicines stocked for sale without a drug licence",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/national/telangana/unlicensed-pharmacy-raided-in-hafeezpet-medicines-worth-10000-seized/article71807065.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/jf0hcn/article71807105.ece/alternates/LANDSCAPE_1200/iStock-1390982572.jpg",
+      "publishedAt": "15 mins ago",
+      "timestamp": 1797058553000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 51408,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "TG SAFE officials find 21 varieties of medicines stocked for sale without a drug licence",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": true
+    },
+    {
+      "id": "live-127a0d94011e",
+      "category": "Culture",
+      "title": "Instagram restricts Wayanad Literature Festival post, organisers seek explanation",
+      "deck": "An Instagram post announcing the speaker line-up for the Wayanad Literature Festival’s December edition has been made unavailable in India. A notice sent to the organisers cites legal requirements under the IT Rules but does not explain what prompted the re...",
+      "author": "Newslaundry (Independent)",
+      "role": "Newslaundry (Independent) · Independent",
+      "sourceName": "Newslaundry (Independent)",
+      "sourceType": "Independent",
+      "sourceUrl": "https://www.newslaundry.com/2026/12/12/instagram-restricts-wayanad-literature-festival-post-organisers-seek-explanation",
+      "imageUrl": "https://cf-images.assettype.com/newslaundry/2026-12-12/5bbkscxx/thenewsminute2026-12-12fmzcbpneWayanadlitfest.avif",
+      "publishedAt": "17 mins ago",
+      "timestamp": 1797058441000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 51333,
+      "palette": [
+        "#3b0764",
+        "#581c87",
+        "#e879f9"
+      ],
+      "motif": "wave",
+      "paragraphs": [
+        "An Instagram post announcing the speaker line-up for the Wayanad Literature Festival’s December edition has been made unavailable in India. A notice sent to the organisers cites legal requirements under the IT Rules but does not explain what prompted the re...",
+        "Published by Newslaundry (Independent) (Independent desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Newslaundry (Independent)."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": true
+    },
+    {
+      "id": "live-519fe3b5eb7e",
+      "category": "Politics",
+      "title": "Amit Shah presents President's Colour to Bihar Police",
+      "deck": "The ceremony was held at the BSAP-5 premises on the outskirts of the state capital, in the presence of Chief Minister Samrat Choudhary and other dignitaries",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/national/bihar/amit-shah-presents-presidents-colour-to-bihar-police/article71807075.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/jmq6jt/article71807095.ece/alternates/LANDSCAPE_1200/Screenshot%202.png",
+      "publishedAt": "17 mins ago",
+      "timestamp": 1797058408000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 51311,
+      "palette": [
+        "#450a0a",
+        "#7f1d1d",
+        "#f87171"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "The ceremony was held at the BSAP-5 premises on the outskirts of the state capital, in the presence of Chief Minister Samrat Choudhary and other dignitaries",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-404a34921e63",
+      "category": "Politics",
+      "title": "T.N. forest department continues to track the tiger, says Minister | LIVE",
+      "deck": "Principal Chief Conservator of Forests-cum-Chief Wildlife Warden clarified to the Madras High Court that the permission to “hunt” the tiger did not mean to necessarily shoot it dead",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escape-live-updates-arignar-anna-zoological-park-vandalur-chennai-december-11-2026/article71802670.ece",
+      "imageUrl": "",
+      "publishedAt": "21 mins ago",
+      "timestamp": 1797058204000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 51175,
+      "palette": [
+        "#450a0a",
+        "#7f1d1d",
+        "#f87171"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "Principal Chief Conservator of Forests-cum-Chief Wildlife Warden clarified to the Madras High Court that the permission to “hunt” the tiger did not mean to necessarily shoot it dead",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-1c887c1bd7c8",
+      "category": "Culture",
+      "title": "Wayanad Literature Festival: Instagram restricts post on sessions featuring Priyanka Gandhi, John Brittas and Sourav Das, say organisers",
+      "deck": "The festival is slated to be held from December 19 to 23 at Mananthavady in Wayanad",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/national/kerala/wayanad-literature-festival-instagram-post-priyanka-gandhi-cjp-saurav-das-john-brittas-restricted/article71807042.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/4tez3x/article71807087.ece/alternates/LANDSCAPE_1200/wlf%20post.jpg",
+      "publishedAt": "22 mins ago",
+      "timestamp": 1797058145000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 51136,
+      "palette": [
+        "#3b0764",
+        "#581c87",
+        "#e879f9"
+      ],
+      "motif": "wave",
+      "paragraphs": [
+        "The festival is slated to be held from December 19 to 23 at Mananthavady in Wayanad",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-5ba3b639b584",
+      "category": "India",
+      "title": "Two women killed, three injured as SUV driven by minor hits group in Nagole",
+      "deck": "Nagole police were investigating the circumstances of the crash, including the minor allegedly driving the car and the possibility of overspeeding",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/national/telangana/two-women-killed-three-injured-as-suv-driven-by-minor-hits-group-in-nagole/article71807034.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/yhqh80/article71807088.ece/alternates/LANDSCAPE_1200/iStock-157404566%203.jpg",
+      "publishedAt": "25 mins ago",
+      "timestamp": 1797057952000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 51007,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "Nagole police were investigating the circumstances of the crash, including the minor allegedly driving the car and the possibility of overspeeding",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-c42086a642ee",
+      "category": "India",
+      "title": "Five workers dead after gas leak at Maharashtra chemical unit",
+      "deck": "The accident occurred at Harman Finochem Limited, a company that manufactures active pharmaceutical ingredients (APIs) and other chemical products",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/national/maharashtra/maharashtra-chemical-unit-gas-leak-worker-death-toll-updates/article71807022.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/g260j1/article71807029.ece/alternates/LANDSCAPE_1200/Screenshot%202477.png",
+      "publishedAt": "27 mins ago",
+      "timestamp": 1797057792000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 50900,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "The accident occurred at Harman Finochem Limited, a company that manufactures active pharmaceutical ingredients (APIs) and other chemical products",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-695b5312500b",
+      "category": "India",
+      "title": "Tusker captured in Belur dies on the way to Bandipur; Operation Gaja suspended",
+      "deck": "The forest officials had shot the tranquilliser dart at the animal twice on December 1, but failed to capture it. They tracked it again and captured it after sedating it with tranquilliser dart on December 11.",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/national/karnataka/tusker-captured-in-belur-dies-on-the-way-to-bandipur-operation-gaja-suspended/article71807002.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/srf1c1/article71807040.ece/alternates/LANDSCAPE_1200/9911_11_12_2026_19_28_50_1_IMG_20261211_WA0490.JPG",
+      "publishedAt": "30 mins ago",
+      "timestamp": 1797057641000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 50800,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "The forest officials had shot the tranquilliser dart at the animal twice on December 1, but failed to capture it. They tracked it again and captured it after sedating it with tranquilliser dart on December 11.",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-b5a1c1f2260e",
+      "category": "India",
+      "title": "PM Modi four-nation tour LIVE: Future of India-Canada partnership 'promising', says Modi at Toronto rally",
+      "deck": "PM Mark Carney was not present, but PM Modi credited his \"visionary leadership\" for the new energy and momentum in bilateral ties",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+      "imageUrl": "",
+      "publishedAt": "33 mins ago",
+      "timestamp": 1797057467000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 50684,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "PM Mark Carney was not present, but PM Modi credited his \"visionary leadership\" for the new energy and momentum in bilateral ties",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-4eee3be2000b",
+      "category": "Politics",
+      "title": "JD-U leaders meet at party’s national working president Sanjay Jha’s residence in Patna",
+      "deck": "Party insiders told The Hindu that party chief Nitish Kumar has thrown enough hints that Sanjay Kumar Jha would be the next party president and his son Nishant Kumar would gain further experience while being in the cabinet",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/national/bihar/jd-u-leaders-meet-at-partys-national-working-president-sanjay-jhas-residence-in-patna/article71804759.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/ovp5df/article71807072.ece/alternates/LANDSCAPE_1200/PTI12_11_2026_000156B.jpg",
+      "publishedAt": "33 mins ago",
+      "timestamp": 1797057444000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 50668,
+      "palette": [
+        "#450a0a",
+        "#7f1d1d",
+        "#f87171"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "Party insiders told The Hindu that party chief Nitish Kumar has thrown enough hints that Sanjay Kumar Jha would be the next party president and his son Nishant Kumar would gain further experience while being in the cabinet",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-585a70ff5b7c",
+      "category": "India",
+      "title": "Terror module busted in Punjab, one held with hand grenades and drone",
+      "deck": "Preliminary investigation revealed that the accused retrieved the consignment on the directions of Pakistan-based handlers, police said",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/national/punjab/terror-module-busted-in-punjab-one-held-with-hand-grenades-and-drone/article71807049.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/7ko0tq/article71807066.ece/alternates/LANDSCAPE_1200/iStock-1326793926%201.jpg",
+      "publishedAt": "34 mins ago",
+      "timestamp": 1797057427000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 50657,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "Preliminary investigation revealed that the accused retrieved the consignment on the directions of Pakistan-based handlers, police said",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-994747bd7918",
+      "category": "Business",
+      "title": "Maharashtra FDA suspends licences of 29 food establishments, seizes stock worth ₹6.25 crore",
+      "deck": "Licences of 15 establishments in Mumbai were suspended, and nearly 152 tonnes of roasted arecanut were seized in Nagpur, with eight people arrested in action against prohibited food products",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/national/maharashtra/maharashtra-fda-suspends-licences-of-29-food-establishments-seizes-stock-worth-625-crore/article71805306.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/ke2xrb/article71807067.ece/alternates/LANDSCAPE_1200/PTI12_03_2026_000442B.jpg",
+      "publishedAt": "35 mins ago",
+      "timestamp": 1797057331000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 50593,
+      "palette": [
+        "#14532d",
+        "#166534",
+        "#4ade80"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "Licences of 15 establishments in Mumbai were suspended, and nearly 152 tonnes of roasted arecanut were seized in Nagpur, with eight people arrested in action against prohibited food products",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-6d732eb60208",
+      "category": "Business",
+      "title": "Who is Shreyan Ray? Meet IIT Kharagpur student who secured a pre-placement offer worth ₹5.2 crore from Jane Street",
+      "deck": "IIT Kharagpur student Shreyan Ray has secured a ₹5.2-crore annual pre-placement offer from Jane Street, highlighting his achievements in mathematics and competitive programming. His success comes amid reports of other IIT graduates facing job market uncerta...",
+      "author": "Mint",
+      "role": "Mint · Indian Press",
+      "sourceName": "Mint",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.livemint.com/news/trends/who-is-shreyan-ray-meet-iit-kharagpur-student-who-secured-a-pre-placement-offer-worth-rs-5-2-crore-from-jane-street-11797056650051.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/Shreyan_Ray_IIT_kharagpur_1797056996132_FBnT_1797056996264_lUxb_01bdf9dc-6b13-44c8-bdfc-b9c6341a632a_aYfr.jpg",
+      "publishedAt": "36 mins ago",
+      "timestamp": 1797057302000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 50574,
+      "palette": [
+        "#14532d",
+        "#166534",
+        "#4ade80"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "IIT Kharagpur student Shreyan Ray has secured a ₹5.2-crore annual pre-placement offer from Jane Street, highlighting his achievements in mathematics and competitive programming. His success comes amid reports of other IIT graduates facing job market uncerta...",
+        "Published by Mint (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Mint."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-e3e18461dfcc",
+      "category": "India",
+      "title": "Vandalur tiger trail: Day-wise updates as massive search is on to capture the big cat near Chennai",
+      "deck": "The massive search operation, which includes National Security Guard (NSG) commandos and Tamil Nadu Police commandos, enters day 8 on December 12, 2026, as authorities attempt to capture the elusive tiger",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escaped-key-day-wise-updates-massive-search-gfd-22-chennai/article71794899.ece",
+      "imageUrl": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-tamilnadu/hjxq3v/article71789396.ece/alternates/LANDSCAPE_1200/Missing-tiger-sGCSGTC35C.3.jpg.jpg",
+      "publishedAt": "40 mins ago",
+      "timestamp": 1797057068000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 50418,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "The massive search operation, which includes National Security Guard (NSG) commandos and Tamil Nadu Police commandos, enters day 8 on December 12, 2026, as authorities attempt to capture the elusive tiger",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-6fec8f2fd294",
+      "category": "Business",
+      "title": "Lieutenant General Subhasis Das takes over as Indian Army's Director General Financial Planning",
+      "deck": "Lieutenant General Subhasis Das, Sena Medal (SM), is the new Director General Financial Planning (DGFP) of the Indian Army. He assumed charge on November 3, 2026.",
+      "author": "Mint",
+      "role": "Mint · Indian Press",
+      "sourceName": "Mint",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.livemint.com/news/india/lieutenant-general-subhasis-das-takes-over-as-indian-armys-director-general-financial-planning-11797056207336.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/HZRdVuRbwAAzDgW_1797056198212_EgPw_1797056202114_6ehE_7b121c66-7680-4b7d-bbea-d3e1dee34c43_YnOM.jpg",
+      "publishedAt": "40 mins ago",
+      "timestamp": 1797057066000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 50416,
+      "palette": [
+        "#14532d",
+        "#166534",
+        "#4ade80"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "Lieutenant General Subhasis Das, Sena Medal (SM), is the new Director General Financial Planning (DGFP) of the Indian Army. He assumed charge on November 3, 2026.",
+        "Published by Mint (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Mint."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-360031dcb827",
+      "category": "Technology",
+      "title": "Wordle today: The answer and hints for December 12, 2026",
+      "deck": "&nbsp;&nbsp; Mashable Today’s Wordle #2002 Hints, Clues And Answer For Saturday, December 12 &nbsp;&nbsp; Forbes NYT Wordle Today #2001: Hint and Answer for Friday, December 11 &nbsp;&nbsp; Parade Magazine I’ve played Wordle every day for 4 years — to celeb...",
+      "author": "Mashable",
+      "role": "Mashable · Google News",
+      "sourceName": "Mashable",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15d1ltS3htc3YyVnhyNGhyeC1wOC10SXRaaEE0YmQxZFRKb1YtaVY2WTJZdENJR2NER0xjVW5QU3NYVTZfd0FvZWNDdEpFMkVUc05oNHFlNHFNbW5qb2ppZml5d2VwS2RIenZHblpYc0paRkFJeEpUdVllTQ?oc=5",
+      "imageUrl": "",
+      "publishedAt": "50 mins ago",
+      "timestamp": 1797056461000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 50013,
+      "palette": [
+        "#1e1b4b",
+        "#312e81",
+        "#a78bfa"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "&nbsp;&nbsp; Mashable Today’s Wordle #2002 Hints, Clues And Answer For Saturday, December 12 &nbsp;&nbsp; Forbes NYT Wordle Today #2001: Hint and Answer for Friday, December 11 &nbsp;&nbsp; Parade Magazine I’ve played Wordle every day for 4 years — to celeb...",
+        "Published by Mashable (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Mashable."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-82f18fbaef0f",
+      "category": "India",
+      "title": "What is the 30-year-old Ganga Water Treaty about?",
+      "deck": "The Ganga Water Treaty, which governs the dry-season sharing of Ganga waters between India and Bangladesh, was negotiated in 1996 during an Awami League government for a period of 30 years",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/national/what-is-the-ganga-water-treaty-and-where-do-india-and-bangladesh-stand/article71794735.ece",
+      "imageUrl": "https://th-i.thgim.com/public/news/national/uakt6u/article71794750.ece/alternates/LANDSCAPE_1200/image%2015.jpeg",
+      "publishedAt": "55 mins ago",
+      "timestamp": 1797056122000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 49787,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "The Ganga Water Treaty, which governs the dry-season sharing of Ganga waters between India and Bangladesh, was negotiated in 1996 during an Awami League government for a period of 30 years",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-a999d495bbfe",
+      "category": "Sports",
+      "title": "NEP vs JER, 13th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
+      "deck": "Live developing report via Cricbuzz on Google News · Cricket & Sports. Open full dispatch for details and source link.",
+      "author": "Cricbuzz",
+      "role": "Cricbuzz · Google News",
+      "sourceName": "Cricbuzz",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMkhhQWNJUi1XcjIyc2diQ1RxQThjTjF5TDZqb0dHMHh5dXV3N1UyOHVQLUg3blM5bkpSYlkzUmZLTEhZb3R1ancwb1VDeVAtWElyY1dvUVJaQnhCc05FM1lOV1hiREs0Z2ZFNzVwRE9OUWJMamtDM2VFMGF3Q0ZEeTdBSkVPTWQ5RnFtQkd5ZU5Bbmp3UFRJZnA4TG02dTF1U1JYQlp4dno2MUdrNUZoaklOU1RxV3pi?oc=5",
+      "imageUrl": "",
+      "publishedAt": "59 mins ago",
+      "timestamp": 1797055875000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 49622,
+      "palette": [
+        "#0c4a6e",
+        "#0369a1",
+        "#38bdf8"
+      ],
+      "motif": "stadium",
+      "paragraphs": [
+        "Live developing report via Cricbuzz on Google News · Cricket & Sports. Open full dispatch for details and source link.",
+        "Published by Cricbuzz (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Cricbuzz."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-982ba1f2ffa3",
+      "category": "Culture",
+      "title": "Caste identity in Makkal Kaavalan, and making sense of CBFC’s decisions | Explained",
+      "deck": "The film follows a Dalit trainee sub-inspector who faces caste discrimination within the police system; the protagonist’s name, S. Ambethkar, refers to Dr. B.R. Ambedkar and is central to the film’s exploration of caste identity",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/entertainment/movies/caste-identity-in-makkal-kaavalan-and-making-sense-of-cbfcs-decisions-explained/article71807020.ece",
+      "imageUrl": "https://th-i.thgim.com/public/news/national/uxulno/article71807014.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-12%20113203.png",
+      "publishedAt": "1 hr ago",
+      "timestamp": 1797055868000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 49618,
+      "palette": [
+        "#3b0764",
+        "#581c87",
+        "#e879f9"
+      ],
+      "motif": "wave",
+      "paragraphs": [
+        "The film follows a Dalit trainee sub-inspector who faces caste discrimination within the police system; the protagonist’s name, S. Ambethkar, refers to Dr. B.R. Ambedkar and is central to the film’s exploration of caste identity",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-0780db396deb",
+      "category": "India",
+      "title": "Six spice processing units lose FSSAI licenses after food safety officials inspect 11 units in Hyderabad",
+      "deck": "Workers processing the edible items were found chewing gutka, and officials reported heavy fly and cockroach infestation, greasy walls and waste dumped beside the manufacturing area",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/national/telangana/six-spice-processing-units-lose-fssai-licenses-after-food-safety-officials-inspect-11-units-in-hyderabad/article71806984.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/og6j6g/article71807001.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-12%20at%2011.24.17.jpeg",
+      "publishedAt": "1 hr ago",
+      "timestamp": 1797055786000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 49563,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "Workers processing the edible items were found chewing gutka, and officials reported heavy fly and cockroach infestation, greasy walls and waste dumped beside the manufacturing area",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-9637b534241e",
+      "category": "India",
+      "title": "Dispute over 'harassment' of woman leads to firing near Mumbai, 2 shot dead",
+      "deck": "&nbsp;&nbsp; The Times of India Man Accused Of Harassing Woman Opens Fire Outside Her Thane Home, 2 Killed &nbsp;&nbsp; NDTV Two dead as security guard opens fire outside Mumbai residential society | India News &nbsp;&nbsp; Hindustan Times Maharashtra: Two...",
+      "author": "The Times of India",
+      "role": "The Times of India · Google News",
+      "sourceName": "The Times of India",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPWGxZc0FzMWdTNlBYWkg0YXZUSFNta3RqQW83a0s5SHRVaGxYVE5oMmVPOS14OUVNTnp0ZFRkSFlmOHBDMnA0NHhOaWhoek1WT3hfVmhna05VTUNPNHJaNTlKTG0wenNkcUptWVRFMmhnbWxTdVlZNF9nTmlHeVlKaS1sZDlYZzBBOVhUM3Y2RUd0VXoxUFdlbzFvR28zb1RneVVKa0V0WkJGSXRnSUUyM3RQNmJWREp6cm9adHVuQTNObklDUGZnTTNQVFB5SUgxUzhhdmd5Z0NUdUo0MFhWcXBxci1KczhjSXdLWVNvdmRFYk1tYlIwdWxHZWVLeHo5a3g3cDFxai1Wdw?oc=5",
+      "imageUrl": "",
+      "publishedAt": "1 hr ago",
+      "timestamp": 1797055140000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 49132,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "&nbsp;&nbsp; The Times of India Man Accused Of Harassing Woman Opens Fire Outside Her Thane Home, 2 Killed &nbsp;&nbsp; NDTV Two dead as security guard opens fire outside Mumbai residential society | India News &nbsp;&nbsp; Hindustan Times Maharashtra: Two...",
+        "Published by The Times of India (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Times of India."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-d6905d460b7a",
+      "category": "Business",
+      "title": "‘Still can’t accept it’: Punch the monkey no more; why the world is mourning the young Japanese macaque",
+      "deck": "Punch, a young Japanese macaque who became famous for carrying a stuffed orangutan after his mother rejected him, died at 16 months. As he gradually joined other monkeys, people around the world followed his progress and mourned his death.",
+      "author": "Mint",
+      "role": "Mint · Indian Press",
+      "sourceName": "Mint",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.livemint.com/news/trends/still-can-t-accept-it-punch-the-monkey-no-more-why-the-world-is-mourning-the-young-japanese-macaque-11797053827872.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/JAPAN-ANIMAL-PUNCH-11_1797054471038_oPSN_1797054484155_ZsnT_f70030a9-d611-43d9-9b21-27f11628ca18_1Un1.jpg",
+      "publishedAt": "1 hr ago",
+      "timestamp": 1797055030000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 49059,
+      "palette": [
+        "#14532d",
+        "#166534",
+        "#4ade80"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "Punch, a young Japanese macaque who became famous for carrying a stuffed orangutan after his mother rejected him, died at 16 months. As he gradually joined other monkeys, people around the world followed his progress and mourned his death.",
+        "Published by Mint (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Mint."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-d264987d3bf0",
+      "category": "Sports",
+      "title": "'He just kept calling himself Roger Federer': Nathan Lyon on Virat Kohli's Adelaide masterclass",
+      "deck": "&nbsp;&nbsp; The Times of India Nathan Lyon Recalls Virat Kohli’s Adelaide Masterclass and Roger Federer Comparisons &nbsp;&nbsp; INDIA New England News \"Gave me a lot of problems to solve....\": Nathan Lyon on his battles with Virat Kohli ahead of Border-Ga...",
+      "author": "The Times of India",
+      "role": "The Times of India · Google News",
+      "sourceName": "The Times of India",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMEJWdU13VHVta3Vwd3EwUDFQSDRoeGFRWktYSllHRlctVGx0RXJBYUstYk5TOG81VmVucnc0ZkxsOVNySGRSbTJvRVd3VHAwOFVuM2FPRC1YejdvSzZtdXdlTmNOWnU4d1pfNTlxamltQ0JjeDJWWkZYWS1KQ2dfVnctcWdBU2hJclRYeU4xMmFPeDd0M1NfS2NubGZhM0RBY2ZiNlVxUkYxdFZDZWp5MjJfX0dxTHQycWNlRzdfRXltUUVjMHNGTDFEQ1ZqSTdrODdPQXVGRlhZV3d1YUxoUGJYUVVxN3FTZ1p3ZmIyUF9rLVV3b19RS0dmaHd5ZXM0dU9r?oc=5",
+      "imageUrl": "",
+      "publishedAt": "1 hr ago",
+      "timestamp": 1797054960000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 49012,
+      "palette": [
+        "#0c4a6e",
+        "#0369a1",
+        "#38bdf8"
+      ],
+      "motif": "stadium",
+      "paragraphs": [
+        "&nbsp;&nbsp; The Times of India Nathan Lyon Recalls Virat Kohli’s Adelaide Masterclass and Roger Federer Comparisons &nbsp;&nbsp; INDIA New England News \"Gave me a lot of problems to solve....\": Nathan Lyon on his battles with Virat Kohli ahead of Border-Ga...",
+        "Published by The Times of India (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Times of India."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-cecedccded38",
+      "category": "India",
+      "title": "Escaped Vandalur tiger spotted on camera traps on eighth day of search; capture efforts continue",
+      "deck": "The elusive tiger was caught on camera six times between Friday night and Saturday morning; however, the Forest Department’s veterinary team could not get a clear line of sight to administer another tranquiliser dart",
+      "author": "The Hindu",
+      "role": "The Hindu · Indian Press",
+      "sourceName": "The Hindu",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-spotted-on-camera-traps-on-eighth-day-of-search-capture-efforts-continue/article71806859.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/wy9j3w/article71806980.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-12%20105334.png",
+      "publishedAt": "1 hr ago",
+      "timestamp": 1797054905000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 48976,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "The elusive tiger was caught on camera six times between Friday night and Saturday morning; however, the Forest Department’s veterinary team could not get a clear line of sight to administer another tranquiliser dart",
+        "Published by The Hindu (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-deb808ebcf0d",
+      "category": "Science",
+      "title": "Quote of the Day by Stephen Hawking: 'God not only plays dice, but sometimes throws them where they canno",
+      "deck": "&nbsp;&nbsp; The Times of India",
+      "author": "The Times of India",
+      "role": "The Times of India · Google News",
+      "sourceName": "The Times of India",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMEV6S3FudW9UMWtpSjI0M2Z6VnYyWXlZcHBqTTZ4T2trMXBzS1FQXzVLQnV6U21HY0x6eGxseTBkTm85UXVvMk9CbkRBU1Z3T284ZGw2Z1ZqWnluUEFDcXg1Y3hmWVNTakdMcGlLeGJIWWNFR2w5WnVTQ3FMSk5tUTlVTWVEeHVZWXZBR0JxVmV2ZWNyelhqWlJicEU4R2dBX2JLYWowUDd6d1lhb29LR3VQWmdzNVNhbldiT0pEVVljUkFZLUpSMjhEUng2RUkyaGtNa0libWhnYmZPMjNWQWk1R2tyd1R2clpjS0Q4SVlZTmhsNDlFX0VITEJ4ZEs1OFJXZmxTenhOXy14SEHSAZMCQVVfeXFMUDRPYllBUEREQW5UMnZlZUQ2Sml5R0c2dnFrdkFteHRodUZMRzZlUm1EdlJJR2g5bzNkOGc4RFBBQTVsLWgwNkprYldLa0cxMTJPRU1BSFBJVDNzdnJjSDZuQUJrb1N3U0dmZmhIcnRkYXN0OHFSVzVYdkdMNlB0N1FoS2VLQWktcU5tSThwWUtkem5qVmVtc0VscHlNTmFlOERYeVVBNE5HMVg5NHIwM001Nk1HMTJCdDFIckstV2VUNnc3eFQwbjVFZnZXMWZkNFVvSzhZa3VwaW5kRElCY1FyMkVBMzJnSXNrYmZUZFFMa05ZSzRYb0s0UE83aWZ3cHNBOWJIeDBTbnhacTUwS3Boc28?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2 hrs ago",
+      "timestamp": 1797052560000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 47412,
+      "palette": [
+        "#042f2e",
+        "#115e59",
+        "#2dd4bf"
+      ],
+      "motif": "orbit",
+      "paragraphs": [
+        "&nbsp;&nbsp; The Times of India",
+        "Published by The Times of India (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Times of India."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-92d8406a7447",
+      "category": "Sports",
+      "title": "'Could lose temper over small matters': Gautam Gambhir's former coach recalls his angry side",
+      "deck": "&nbsp;&nbsp; The Times of India Gambhir used to lose temper over small matters: Balwinder Sandhu &nbsp;&nbsp; Inshorts Gautam Gambhir’s temper worried me even in his U-19 days &nbsp;&nbsp; Mid-Day \"Could Lose Temper Over Small Matters\": Gautam Gambhir's Ex-...",
+      "author": "The Times of India",
+      "role": "The Times of India · Google News",
+      "sourceName": "The Times of India",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOXUyeVZnWjRwVFpzVHVqM2VLb0FNREF3OFRMd2Rqb2g3RDU3WkR5Z2xFejRYN0pZMnFXVk16ZlgxZUFHMUg1MjcyZjRQeURLYV9KNUZtR0djVk5nd2d6ak4zbENQc3lzcXFkaXdqMWF2SEhLOEVta3Fqb09ET2hSU2QxLWw4dXBCdVNubWFZYnRWQUs4aDlRRjk0NzdPNjgyUFUtWFNSRFRvUTRxUDlWRnZyd1VaLVhwU2JxWFBnUjhpU1BXdDFtZXlYUUZsYUJBTWp2R2JhSF93cDBCUHhsUDZvNjZkTkI0T21hWnZZNm9ScEtwUXQwNUdSVnNHM0U?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2 hrs ago",
+      "timestamp": 1797051780000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 46892,
+      "palette": [
+        "#0c4a6e",
+        "#0369a1",
+        "#38bdf8"
+      ],
+      "motif": "stadium",
+      "paragraphs": [
+        "&nbsp;&nbsp; The Times of India Gambhir used to lose temper over small matters: Balwinder Sandhu &nbsp;&nbsp; Inshorts Gautam Gambhir’s temper worried me even in his U-19 days &nbsp;&nbsp; Mid-Day \"Could Lose Temper Over Small Matters\": Gautam Gambhir's Ex-...",
+        "Published by The Times of India (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Times of India."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-fe0adbb05c79",
+      "category": "Politics",
+      "title": "PM Modi says India-Canada expect $70 billion in trade by 2030 as two sides work to finalise CEPA amid strained relations",
+      "deck": "Prime Minister Narendra Modi's Canada visit comes as New Delhi and Ottawa work towards finalising a landmark trade pact and have set a target of $70 billion in bilateral trade by 2030, signalling efforts to rebuild strained ties and deepen economic cooperat...",
+      "author": "Mint",
+      "role": "Mint · Indian Press",
+      "sourceName": "Mint",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.livemint.com/news/india/pm-modi-says-india-canada-expect-70-billion-in-trade-by-2030-as-two-sides-work-to-finalise-cepa-amid-strained-relations-11797051044932.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/CANADA-INDIA-POLITICS-MODI-14_1797051520707_IhSe_1797051538903_2Ler_e622dde9-388d-4056-a99d-abb1e3d1c267_qsRO.jpg",
+      "publishedAt": "2 hrs ago",
+      "timestamp": 1797051707000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 46844,
+      "palette": [
+        "#450a0a",
+        "#7f1d1d",
+        "#f87171"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "Prime Minister Narendra Modi's Canada visit comes as New Delhi and Ottawa work towards finalising a landmark trade pact and have set a target of $70 billion in bilateral trade by 2030, signalling efforts to rebuild strained ties and deepen economic cooperat...",
+        "Published by Mint (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Mint."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-25dfe23064b6",
+      "category": "Technology",
+      "title": "Rocchiccioli sent for scans after suffering finger injury",
+      "deck": "&nbsp;&nbsp; Cricinfo See more headlines and perspectives on Google News",
+      "author": "Cricinfo",
+      "role": "Cricinfo · Google News",
+      "sourceName": "Cricinfo",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOV96emJETDdtVUV5QU1tc215b1ZaQVlrOENMd3hyMkVoMmRzc0JGM3hiVC1EdVBkRW5LZXV6QjR2V19ZNURsZXlvZmQ1dXlsT3llTzYzVy1tbWhxWG93TThrcW1lQjBEUEtuUTZoRVRucWd6aDhGd3pCa1M3YmRpb19Ub01JREVPYWVmQnlIR2lacVluYlhHdXNxYkh4Z1N5NWZsMNIBtgFBVV95cUxNSVVsVzdScXM1SWoxU0xYS2hjNkJqYnJsNzJXY0dRdVhDVnZBaFNBQnRuSUxtMTQ5b3ZoWkdDUV82Mzc0YW9YVzNaaGxKY2dTVDg2WG1ZdERwUzBERjhLR1J6SHl4SzFQUVRyNElUOUN6UEZZTVRQVkYxQWNIVVp3T01DamxFcXhkUDZXdGlKQU5IX3puWTdDaXEzTHA4Yks0RGhxZDhsYzBudXhBTXFBc0xlVk1jQQ?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2 hrs ago",
+      "timestamp": 1797050886000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 46296,
+      "palette": [
+        "#1e1b4b",
+        "#312e81",
+        "#a78bfa"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "&nbsp;&nbsp; Cricinfo See more headlines and perspectives on Google News",
+        "Published by Cricinfo (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Cricinfo."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-2cc5fc8e50d3",
+      "category": "World",
+      "title": "'Canada Could Become 51st US State': Trump's Commerce Secretary Berated Carney During China Trade Meet",
+      "deck": "&nbsp;&nbsp; News18 Lutnick berated Carney during trade meeting with Trump in China, sources say &nbsp;&nbsp; The Globe and Mail 'No progress, no setbacks': Canada PM Carney on trade negotiations with US &nbsp;&nbsp; The Times of India What Is at Stake for...",
+      "author": "News18",
+      "role": "News18 · Google News",
+      "sourceName": "News18",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQldTU2E4X190UDdDN0VEUlIyWVdOY1ZLanVSTXpBMFRrQ2c4eTZHZDRpSjR6OE55X1BKcDJjdmxwVzRTYW1BNEEzNkptTlhzcVZqYWI3X3JGVjh6WVlpckRIX0NHTkJsU0lpaWlSekNDYzFxaFAtWWJObjFMWmlveHROR2tZdkN2dTZTZlg5Q29SQ29jSTZPLXhQdEtiaWhQUkdkT19xcU02dHA4bVUwcUlFY2xpX0syTWoweGVyWnMtY0F3Unl2WWtLNUd6RW51cGtfb0xVaGZJYU9VaUp30gHkAUFVX3lxTFBpZUlVTnFxa3RfSFlNSmt3eGlOLWtrY0R6MUZfckRha1RMQWV4SDlEWnh5VjdpMTh6WnI2dEFaUEZibmd0Q0lZOGRLQzg2TGxnSVkzXzR2cXh6SDZtTHM4dDZRMXR2TWQzaE4zSzBrM05rdU5mQWZxbVlkOUlsMHhrX0Z0cVk4SVJ6UDVIMGlwdE5BTnBQWWg1Mnhmcm5TdW5EbDJjVHhBSGVLRG15TEt4OWN2WmNIc3FMeEg2SmNkUnNTcHc0cFNhbnBiTm9UUWZxcHpPdHVSamI0YkR4OGV0eHNGSw?oc=5",
+      "imageUrl": "",
+      "publishedAt": "3 hrs ago",
+      "timestamp": 1797049274000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 45221,
+      "palette": [
+        "#0f172a",
+        "#1d4ed8",
+        "#38bdf8"
+      ],
+      "motif": "globe",
+      "paragraphs": [
+        "&nbsp;&nbsp; News18 Lutnick berated Carney during trade meeting with Trump in China, sources say &nbsp;&nbsp; The Globe and Mail 'No progress, no setbacks': Canada PM Carney on trade negotiations with US &nbsp;&nbsp; The Times of India What Is at Stake for...",
+        "Published by News18 (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on News18."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-98d3ff02463c",
+      "category": "Business",
+      "title": "‘Snowball for Christmas’: Social media reacts as Anthropic cofounder and wife pledge $2.3 billion to 20 million children",
+      "deck": "Anthropic cofounder Tom Brown and his wife, Michelle Valentine, plan to give shares worth an estimated $2.3 billion to nearly 20 million eligible US children born from 2022 through 2026.&nbsp;",
+      "author": "Mint",
+      "role": "Mint · Indian Press",
+      "sourceName": "Mint",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.livemint.com/news/us-news/snowball-for-christmas-social-media-reacts-as-anthropic-cofounder-and-wife-pledge-2-3-billion-to-20-million-children-11797048121146.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/Trump-AI-14_1797048323196_n066_1797048337440_oN3q_1f86ad32-b88e-420b-8b2d-366e565bc6f5_GOrB.jpg",
+      "publishedAt": "3 hrs ago",
+      "timestamp": 1797049137000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 45130,
+      "palette": [
+        "#14532d",
+        "#166534",
+        "#4ade80"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "Anthropic cofounder Tom Brown and his wife, Michelle Valentine, plan to give shares worth an estimated $2.3 billion to nearly 20 million eligible US children born from 2022 through 2026.&nbsp;",
+        "Published by Mint (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Mint."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-0157a386a6dd",
+      "category": "India",
+      "title": "PM Modi signals reset in India-Canada ties: ‘Dream together, deliver together’",
+      "deck": "",
+      "author": "Jatin Anand",
+      "role": "The Indian Express · Indian Press",
+      "sourceName": "The Indian Express",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://indianexpress.com/article/india/pm-narendra-modi-toronto-speech-india-canada-relations-mike-carney-11002452/",
+      "imageUrl": "https://images.indianexpress.com/2026/12/12-pm-modi-canada-toronto.jpg",
+      "publishedAt": "3 hrs ago",
+      "timestamp": 1797048828000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 44924,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "",
+        "Published by The Indian Express (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Indian Express."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-624b43078ebb",
+      "category": "Business",
+      "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+      "deck": "The US is reopening a port in Texas to live cattle shipments in the latest move by the Trump administration to ease a domestic beef shortage, even as cases of the parasitic New World screwworm surge.",
+      "author": "Mint",
+      "role": "Mint · Indian Press",
+      "sourceName": "Mint",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.livemint.com/news/us-news/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases-11797048658941.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/news_3_1733464427658_1733464446564.jpg",
+      "publishedAt": "3 hrs ago",
+      "timestamp": 1797048658000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 44811,
+      "palette": [
+        "#14532d",
+        "#166534",
+        "#4ade80"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "The US is reopening a port in Texas to live cattle shipments in the latest move by the Trump administration to ease a domestic beef shortage, even as cases of the parasitic New World screwworm surge.",
+        "Published by Mint (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Mint."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-05b7b3ff56ce",
+      "category": "Opinion",
+      "title": "What next after lapse of Ganga Water Treaty? | Explained",
+      "deck": "&nbsp;&nbsp; The Hindu Build a bridge: Editorial on water diplomacy and erosion of India-Bangladesh ties &nbsp;&nbsp; Telegraph India India-Bangladesh Ganges Water Treaty expires without renewal &nbsp;&nbsp; BusinessLine Ganga water treaty talks stalled due...",
+      "author": "The Hindu",
+      "role": "The Hindu · Google News",
+      "sourceName": "The Hindu",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1UyQ1B6V3R5cWpqelRVejg1MXpCajdNRDJaUHY5bEJoSi1TdHQ0NzVIaGZoLVUyTGx1UU04Wlp4Q2tfV0dMUl9kQWNCeEF1VVVhalBXcnkxaUVGdWk0RWo0UER2cmJrSWVJbnFoMGxuYkN3dmc4RHg3UFlpS2FLSU1LOGE2dW5TMlVMVURVRC1FV250NWVfZ2NUSG5vQ1dWeTEtOHZZUERXOWd3N0dwMEJB0gG4AUFVX3lxTE5pOG1jdlRENnRwbjNOVW9RdTluSkY5X2tmTkhuOHhrak44ZUxyZngwZzlVZU84NGRmbDRNRVdsRS1VQmRSLUgxOXFLTjNSN2QwSVJpNDB1RmtFWUE3S0VhZkpWNW05X1djRnJNcko5eDBiem9PdkhoMGJ4QlRPbGpRRFExX0RnTmFRX0tlc1BlX3pYQlFkekl6WndnVEtDZDhaZUU2bC1QM1RrbTJuZU9YY09wYnM0Q00?oc=5",
+      "imageUrl": "",
+      "publishedAt": "3 hrs ago",
+      "timestamp": 1797047887000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 44297,
+      "palette": [
+        "#18181b",
+        "#27272a",
+        "#f87171"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "&nbsp;&nbsp; The Hindu Build a bridge: Editorial on water diplomacy and erosion of India-Bangladesh ties &nbsp;&nbsp; Telegraph India India-Bangladesh Ganges Water Treaty expires without renewal &nbsp;&nbsp; BusinessLine Ganga water treaty talks stalled due...",
+        "Published by The Hindu (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Hindu."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-628ccc6f3776",
+      "category": "Sports",
+      "title": "Spinners, openers give Sharjah Warriorz crucial win",
+      "deck": "&nbsp;&nbsp; Cricbuzz Salamkheil unleashes symphony of chaos to keep Warriorz alive &nbsp;&nbsp; Cricinfo Match Predictions: International League T20 2026 - 26th Match - Sharjah Warriorz vs MI Emirates - December 11th &nbsp;&nbsp; Cricket World Sharjah Warr...",
+      "author": "Cricbuzz",
+      "role": "Cricbuzz · Google News",
+      "sourceName": "Cricbuzz",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVHhsOXNNQmxnR2l3X3dqQ19keUpJYlVmMUVEQmtVR0Zibkpoc2hQbTdWdzI3eVRENWVteS0wYll1aXpidndCWGIyMG5LOUk1R0x2Tlk3SDhBR0pLbDNiR3lHc3l3N3p5MzRVdm5pTWtuUndVNThfWkE3NXo5bU8ydF94ZEcyQ01iUTdiNVdVd1MwSjJmQWxkTXZlSQ?oc=5",
+      "imageUrl": "",
+      "publishedAt": "4 hrs ago",
+      "timestamp": 1797046810000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 43579,
+      "palette": [
+        "#0c4a6e",
+        "#0369a1",
+        "#38bdf8"
+      ],
+      "motif": "stadium",
+      "paragraphs": [
+        "&nbsp;&nbsp; Cricbuzz Salamkheil unleashes symphony of chaos to keep Warriorz alive &nbsp;&nbsp; Cricinfo Match Predictions: International League T20 2026 - 26th Match - Sharjah Warriorz vs MI Emirates - December 11th &nbsp;&nbsp; Cricket World Sharjah Warr...",
+        "Published by Cricbuzz (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Cricbuzz."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-f59329fe73e3",
+      "category": "Business",
+      "title": "Thousands May Lose Pledged Jewellery As Gold Rates Cause Loan Defaults",
+      "deck": "&nbsp;&nbsp; NDTV Profit Gold Loan Auctions: How To Save Your Family Jewellery | Pocket Money &nbsp;&nbsp; The Hindu Thousands to lose jewellery as gold prices make borrowers default on loans &nbsp;&nbsp; India Today Further gold price decline could hit NBF...",
+      "author": "NDTV Profit",
+      "role": "NDTV Profit · Google News",
+      "sourceName": "NDTV Profit",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZHdnVzQ4VW1PRjgzTS1SWjNWb3Y4OG1FYWdfTDVYSTEzV0NfbGRPbEdrcmcwSmN0RUktLXZGT0FhQmNLREFXZ0wxcmo0RUl2VDYzNVJONHY0TE85M3RSamMxR3BVMTduVGhNSmxVSnd1RHF5WU5iczJmWkxscy1kNE5VUGJreWNFbFUzcjUydDN0NlFmSjFtalVOUkU2NmZUSkxKQ3RpMk92RG83LWs2eXNxbE1Od9IBvgFBVV95cUxOM0NDTlBGZzRSVFY0dkZfM3VvazRqcnFpUXZmY3pKS3NIZFJjc1I3aDJHaWFNZUFYYTY1cm10cFVxdWZRUTRDcmwxYXUwUUdqdldkejZwa1RaVjh0Z0NyUk41YTBLdlZaVnNveWRJcDVHS1NWeVhyVVJFSFZ5aUNHSnRhSW10UHdrOTlIOGczS29ld3Q5QlM1dHJpWTlSeS1CN0RLR2FvUUJfVTZnRHYzZWVySFhXcmNpckVIelpB?oc=5",
+      "imageUrl": "",
+      "publishedAt": "4 hrs ago",
+      "timestamp": 1797046642000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 43467,
+      "palette": [
+        "#14532d",
+        "#166534",
+        "#4ade80"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "&nbsp;&nbsp; NDTV Profit Gold Loan Auctions: How To Save Your Family Jewellery | Pocket Money &nbsp;&nbsp; The Hindu Thousands to lose jewellery as gold prices make borrowers default on loans &nbsp;&nbsp; India Today Further gold price decline could hit NBF...",
+        "Published by NDTV Profit (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on NDTV Profit."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-3190161e35b9",
+      "category": "Sports",
+      "title": "IPL Auction 2027: What the teams need",
+      "deck": "&nbsp;&nbsp; Cricbuzz Ipl Auction 2027: The champions' shopping list: What RCB need at IPL 2027 auction | Cricket News &nbsp;&nbsp; The Times of India 5 Players RCB Should Target In IPL 2027 Auction &nbsp;&nbsp; News18 IPL 2027 Auction: 3 players who could...",
+      "author": "Cricbuzz",
+      "role": "Cricbuzz · Google News",
+      "sourceName": "Cricbuzz",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWJ1VDQ0cVNMdmoxQTdwajhBVlhTWFZ0OEJaQ2tsTXR2M1ZTQVFLeEZSVDlILWd0OS1ETWx3dzc1b0Mzb3VxLTIyMEF3S0lzTy0yOWZ0NE9RUmVKTFNyM2oyS0RnNTludm5kMVoxSnlDOHRNYnVla2VWR1BoUEVudkh6XzNQVUR6RFByLVhJdUJjaUp4cElUZQ?oc=5",
+      "imageUrl": "",
+      "publishedAt": "4 hrs ago",
+      "timestamp": 1797046425000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 43322,
+      "palette": [
+        "#0c4a6e",
+        "#0369a1",
+        "#38bdf8"
+      ],
+      "motif": "stadium",
+      "paragraphs": [
+        "&nbsp;&nbsp; Cricbuzz Ipl Auction 2027: The champions' shopping list: What RCB need at IPL 2027 auction | Cricket News &nbsp;&nbsp; The Times of India 5 Players RCB Should Target In IPL 2027 Auction &nbsp;&nbsp; News18 IPL 2027 Auction: 3 players who could...",
+        "Published by Cricbuzz (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Cricbuzz."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-a4cc85f84247",
+      "category": "Science",
+      "title": "River Cauvery yields new 'burrowing' mayfly species in a first for India",
+      "deck": "&nbsp;&nbsp; Research Matters",
+      "author": "Research Matters",
+      "role": "Research Matters · Google News",
+      "sourceName": "Research Matters",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUGI0S295b0dCTkJta0pxRGlHanQyZ3k3d0ZnSXRELWJUQ013cjBmZGNnN0xISW5Pd0lYUHE4Ui01Tk5sZ0ltZnJIZHhQTlE5U3l1UUhTQU5zWUNCOWc2eU4wdndWZ19NLXJsRHdjbW5GeXZxV21VWWNycVNWa0JIQzBhcTFISEtGbVZTRjg4Tmg4OGVWR2JnYWRSSWJfcE4wWGJlVg?oc=5",
+      "imageUrl": "",
+      "publishedAt": "4 hrs ago",
+      "timestamp": 1797046200000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 43172,
+      "palette": [
+        "#042f2e",
+        "#115e59",
+        "#2dd4bf"
+      ],
+      "motif": "orbit",
+      "paragraphs": [
+        "&nbsp;&nbsp; Research Matters",
+        "Published by Research Matters (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Research Matters."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-a06a5ab0f60a",
+      "category": "Politics",
+      "title": "Modi and the politics of clothes",
+      "deck": "A green silk veshti with a stunning gold border, a rather grand angavastram , and vibhuti and kumkum . Prime Minister Narendra Modi arrived in Madurai looking every bit the devotee, ahead of his visit to the Thiruparankundram temple. And then, of course, th...",
+      "author": "Newslaundry (Independent)",
+      "role": "Newslaundry (Independent) · Independent",
+      "sourceName": "Newslaundry (Independent)",
+      "sourceType": "Independent",
+      "sourceUrl": "https://www.newslaundry.com/2026/12/12/modi-and-the-politics-of-clothes",
+      "imageUrl": "https://cf-images.assettype.com/newslaundry/2026-12-11/4ccxx1zw/LME-modi-costume-2.jpg",
+      "publishedAt": "4 hrs ago",
+      "timestamp": 1797046200000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 43172,
+      "palette": [
+        "#450a0a",
+        "#7f1d1d",
+        "#f87171"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "A green silk veshti with a stunning gold border, a rather grand angavastram , and vibhuti and kumkum . Prime Minister Narendra Modi arrived in Madurai looking every bit the devotee, ahead of his visit to the Thiruparankundram temple. And then, of course, th...",
+        "Published by Newslaundry (Independent) (Independent desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Newslaundry (Independent)."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-84be316aed9c",
+      "category": "Business",
+      "title": "US Senate passes bill to avert government shutdown hours before deadline, sending it to Trump",
+      "deck": "The spending bill extends funding for federal agencies through March 19, when Democrats will control both the House and the Senate.",
+      "author": "Mint",
+      "role": "Mint · Indian Press",
+      "sourceName": "Mint",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.livemint.com/news/us-news/us-senate-passes-bill-to-avert-government-shutdown-hours-before-deadline-sending-it-to-trump-11797044681519.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/US-GOV-FUNDING-9_1769702698376_1769702734175_1797044679089_ij06_30d47b61-ebdb-4629-8f87-08a938eb22dd_0BKd.jpg",
+      "publishedAt": "4 hrs ago",
+      "timestamp": 1797045320000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": true,
+      "views": 42586,
+      "palette": [
+        "#14532d",
+        "#166534",
+        "#4ade80"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "The spending bill extends funding for federal agencies through March 19, when Democrats will control both the House and the Senate.",
+        "Published by Mint (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Mint."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-0d3bd0574f1d",
+      "category": "Business",
+      "title": "Delhi AQI drops to 214, IMD forecasts light rain and colder days ahead: Check snow prediction in Himachal, Uttarakhand",
+      "deck": "Delhi’s AQI fell to 214 on Saturday morning from 438 Friday night, though the dashboard rated it severe on the US scale. Light rain or drizzle is forecast, with temperatures dropping to 8°C early next week.&nbsp;",
+      "author": "Mint",
+      "role": "Mint · Indian Press",
+      "sourceName": "Mint",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.livemint.com/news/india/delhi-aqi-drops-to-214-imd-forecasts-light-rain-and-colder-days-ahead-check-snow-prediction-in-himachal-uttarakhand-11797044486992.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/AQI_Delhi_1797044983662_hdDw_1797044987728_aOEJ_d37e0163-552f-4559-858d-55ae352c252b_o7Qi.jpg",
+      "publishedAt": "4 hrs ago",
+      "timestamp": 1797044826000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": false,
+      "views": 42256,
+      "palette": [
+        "#14532d",
+        "#166534",
+        "#4ade80"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "Delhi’s AQI fell to 214 on Saturday morning from 438 Friday night, though the dashboard rated it severe on the US scale. Light rain or drizzle is forecast, with temperatures dropping to 8°C early next week.&nbsp;",
+        "Published by Mint (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Mint."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-d0655c84484c",
+      "category": "Business",
+      "title": "European airlines, including Ryanair, Wizz Air, Jet2 hit by data breach; over 575,000 customers affected | What we know",
+      "deck": "Data breaches at Ryanair, Jet2 and Wizz Air have exposed the personal information of hundreds of thousands of customers. While two incidents involved payment processor Apexx, Wizz Air said its breach was unrelated, warning customers about potential phishing...",
+      "author": "Mint",
+      "role": "Mint · Indian Press",
+      "sourceName": "Mint",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.livemint.com/news/world/european-airlines-including-ryanair-wizz-air-jet2-hit-by-data-breach-over-575-000-customers-affected-what-we-know-11797042932117.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/Ryanair-data-breach_1797043466276_mwTR_1797043466374_OQv0_a36edc86-ad09-4fbb-b0dc-260d881d1801_Tmwt.jpg",
+      "publishedAt": "4 hrs ago",
+      "timestamp": 1797043639000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": false,
+      "views": 41465,
+      "palette": [
+        "#14532d",
+        "#166534",
+        "#4ade80"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "Data breaches at Ryanair, Jet2 and Wizz Air have exposed the personal information of hundreds of thousands of customers. While two incidents involved payment processor Apexx, Wizz Air said its breach was unrelated, warning customers about potential phishing...",
+        "Published by Mint (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Mint."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-c9ba85d40158",
+      "category": "India",
+      "title": "India News live updates 12 Dec, 2026: Punjab Police say ISI-backed module busted, two grenades and drone seized",
+      "deck": "",
+      "author": "The Indian Express",
+      "role": "The Indian Express · Indian Press",
+      "sourceName": "The Indian Express",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://indianexpress.com/article/india/india-breaking-news-live-updates-december-12-2026-punjab-up-election-weather-today-pm-modi-canada-visit-11002320/",
+      "imageUrl": "https://images.indianexpress.com/2026/12/Punjab-police-1_20261212064655.jpg",
+      "publishedAt": "4 hrs ago",
+      "timestamp": 1797043375000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": false,
+      "views": 41289,
+      "palette": [
+        "#0f172a",
+        "#1e3a5f",
+        "#f97316"
+      ],
+      "motif": "grid",
+      "paragraphs": [
+        "",
+        "Published by The Indian Express (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on The Indian Express."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-76b0948d4cf8",
+      "category": "Sports",
+      "title": "Shubman Gill Picks 3 Current India Stars In All-Time ODI XI, Makes Big Call On Rohit Sharma",
+      "deck": "&nbsp;&nbsp; News18 Shubman Gill Snubs Mohammed Shami From His All-Time India XI. Gives This Reason &nbsp;&nbsp; NDTV Sports No Gambhir, no Ganguly, no Shami: Shubman Gill reveals his all-time India XI &nbsp;&nbsp; India Today “Virat Kohli’s Intensity”: Shu...",
+      "author": "News18",
+      "role": "News18 · Google News",
+      "sourceName": "News18",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRjhwalBUdGVVTmJGRVFMdkpNVlJNUTB5aXphYy1HVlRSQnRlOW5TU3ZxM1JlRm13V3p5Z1FqMXV2SHI1dHFZTmhzWXJEY05jZFQwRnoyQU5idmw5dXRwUmgwYTNnTDhFWnh2amJhZ2d0NzJiYnhXT3NtOUd2RWgwRThYUkRZelA1M25QbnBwUFFPMm9EdmlHN2lfUzBGVFY5V3lKZUFhWWtydFRCMEZWTEd2Y3kxNUV1RE43QUo0QTdfNEFZc093RTdiZnYyTzDSAdQBQVVfeXFMTXIxeUlLWkpCd1FKdzc4TkFIeEQ3MXRmUHdEMG9qNFR5UnZkZzVOSXkyNjVUcFpaMVNRX3ZrSmdKYmNVN0lmeXdGelVySnFtMkJpRTY2ZFU4azFVYjRXZXViNlpYcFFOQ1FrdXZmeDRhSWVmWVpOTnNsbkxlMmtTeGp5blNvb2Y2dmFiYm0tV0s4dVJ6WER0OUhwSHBCSEIxeG1BN09xWkdOXzJ2UDFBb2NLTGxzNW9vbzU5SFlYb3JFZW9wOV9zd3RoTFcxYVpPNFl5bTE?oc=5",
+      "imageUrl": "",
+      "publishedAt": "5 hrs ago",
+      "timestamp": 1797042373000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": false,
+      "views": 40621,
+      "palette": [
+        "#0c4a6e",
+        "#0369a1",
+        "#38bdf8"
+      ],
+      "motif": "stadium",
+      "paragraphs": [
+        "&nbsp;&nbsp; News18 Shubman Gill Snubs Mohammed Shami From His All-Time India XI. Gives This Reason &nbsp;&nbsp; NDTV Sports No Gambhir, no Ganguly, no Shami: Shubman Gill reveals his all-time India XI &nbsp;&nbsp; India Today “Virat Kohli’s Intensity”: Shu...",
+        "Published by News18 (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on News18."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-80567bdd70aa",
+      "category": "Sports",
+      "title": "A wait for Shreyas Iyer, a marathon for Jadeja: Selection signals from Vizag",
+      "deck": "&nbsp;&nbsp; India Today Ishan Kishan hints at claiming No. 4 spot for ODI opener against Sri Lanka &nbsp;&nbsp; Rediff.com IND vs. SL ODIs: Is the pressure on Shreyas’ ODI spot justified? &nbsp;&nbsp; The Hindu India Nets Session Hints At Huge Playing XI S...",
+      "author": "India Today",
+      "role": "India Today · Google News",
+      "sourceName": "India Today",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcTB2QkZyZjltZ1VmeVlKN2NETGV6eE1Mb0ttSjJHNVhMdUtSMDE2Wjl0ZWVUSDZ3ejEtWVhWQ1lCN1RpUk52NXk4T0ljdDY0eDdKcDJwYkpabENySkllZzRXMFBOWW5ZYUdKa2U4MVEyc2FrTGVSall2dWNDMEl5cXFtWnpLMGR3Q3FzUHhoYnNJQ2dNdTZDbXBJOW44c3JyMEpjOU1FcXdPcG9RR2swVFV2VlNWN01xMjJvWGVKd3gtaEx5MGR3VjJZbVFwTVJJQTFxbDJ4bkhkUG8tSVBR0gHkAUFVX3lxTE1yWlI3TXNEaThqRWxMcGhodzJSdVhmbDhUaTllLTFodjRXUjVNQ3c3X1poM3Q3ZVlfUDByeHRQRVJSNmM4V2E5X25xV1AzTWM3ZWFhNHF3WTNJdDZpOFMyQ2tNS3J4elFyTHBXNUlMR3BjazAyV0k1VnV3UUxjYm5iRml4ZWhyWERzS0p3YmUzVVQwTUdPUXk4bTlfTFRDWnoxV0QyT2ZyWHlTdWRzRncxMXZKNlZvNFlPWkJqaWgyYnIzeVlDRVctVE9OYy11Nkd1Vkt3VFRWTmh4RG5QTFlGbUIySw?oc=5",
+      "imageUrl": "",
+      "publishedAt": "5 hrs ago",
+      "timestamp": 1797041757000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": false,
+      "views": 40210,
+      "palette": [
+        "#0c4a6e",
+        "#0369a1",
+        "#38bdf8"
+      ],
+      "motif": "stadium",
+      "paragraphs": [
+        "&nbsp;&nbsp; India Today Ishan Kishan hints at claiming No. 4 spot for ODI opener against Sri Lanka &nbsp;&nbsp; Rediff.com IND vs. SL ODIs: Is the pressure on Shreyas’ ODI spot justified? &nbsp;&nbsp; The Hindu India Nets Session Hints At Huge Playing XI S...",
+        "Published by India Today (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on India Today."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-c78d04fa3724",
+      "category": "Business",
+      "title": "US Congress passes funding bill to avert Christmas shutdown",
+      "deck": "&nbsp;&nbsp; Gulf News U.S. Senate passes stopgap Bill to avert govt. shutdown, sends to Trump's desk for signature &nbsp;&nbsp; The Hindu Senate passes funding bill to avert US government shutdown &nbsp;&nbsp; BBC Senate takes key step toward averting a mi...",
+      "author": "Gulf News",
+      "role": "Gulf News · Google News",
+      "sourceName": "Gulf News",
+      "sourceType": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVp3ZUFOMTlEQ2wtZlE4SXQ5Ymd1Mm5iMVRaRG83WWcwOEdIRDUzMm9WX1ZGZUd1MVgxOVdlTkY5OHZ6SEFYaVBKU0pvczZKdUNvMzl6Ylc0NGk4ZE42VDRfUHd3ZldmLVZqTWFkQ3Z4NlZhaGJpcWJoRTJqU1JjYzZHTzhWeVVMeUJsTGhRSHJmZk54ODBuZklTOTVuSzNvZ2pMNU1iOFMwV1XSAb4BQVVfeXFMUFNBU3RtbmZ2alRsNFh4ajNXdE9EdlNOQkg5Z3ZtSmxNOFVmSlZGdjZ3Um9WNHgzQ2hoTms2bnRkY0MxV0oyRmZZdHNfOHdkOThobno0U3JnRDNZNGEyMnhNRWxzbUN6dnIwdU9HVi12WGJwTURvaVlVVmFSVEcwclJ5Qmsybkp5cWVxR0FMak9UdEtfVVF6aUJ0QnJmel9kT25nUkMzaGFQVHhPV0JpdG5LNjlpREhZNklZNXNBZw?oc=5",
+      "imageUrl": "",
+      "publishedAt": "5 hrs ago",
+      "timestamp": 1797041509000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": false,
+      "views": 40045,
+      "palette": [
+        "#14532d",
+        "#166534",
+        "#4ade80"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "&nbsp;&nbsp; Gulf News U.S. Senate passes stopgap Bill to avert govt. shutdown, sends to Trump's desk for signature &nbsp;&nbsp; The Hindu Senate passes funding bill to avert US government shutdown &nbsp;&nbsp; BBC Senate takes key step toward averting a mi...",
+        "Published by Gulf News (Google News desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Gulf News."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    },
+    {
+      "id": "live-f5be3101a762",
+      "category": "Politics",
+      "title": "Nipah virus alert: Haryana issues advisory, death of three Sirsa residents under scrutiny as cases emerge in Telangana",
+      "deck": "Nipah virus alert: Haryana Health Minister Arti Singh Rao appealed to the people not to panic.",
+      "author": "Mint",
+      "role": "Mint · Indian Press",
+      "sourceName": "Mint",
+      "sourceType": "Indian Press",
+      "sourceUrl": "https://www.livemint.com/news/india/nipah-virus-alert-haryana-issues-advisory-death-of-three-sirsa-residents-under-scrutiny-as-cases-emerge-in-telangana-11797040497576.html",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/mm_1769926708894_1769926709197_1797040495872_CWlL_5a101ea8-4073-438d-9ff5-00fe4a303155_jpTp.jpg",
+      "publishedAt": "5 hrs ago",
+      "timestamp": 1797041470000,
+      "readTime": "3 min read",
+      "isLiveFeed": true,
+      "isBreaking": false,
+      "views": 40019,
+      "palette": [
+        "#450a0a",
+        "#7f1d1d",
+        "#f87171"
+      ],
+      "motif": "city",
+      "paragraphs": [
+        "Nipah virus alert: Haryana Health Minister Arti Singh Rao appealed to the people not to panic.",
+        "Published by Mint (Indian Press desk) and automatically syndicated to The India Dispatch live wire.",
+        "This summary is updated automatically during each scheduled news sync. Use the original source link below to inspect the complete report, data tables, and updates on Mint."
+      ],
+      "comments": [],
+      "isHero": false,
+      "isSecondaryHero": false
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-12-12T07:10:41.886Z",
+    "syncIntervalMinutes": 15,
+    "totalArticles": 48,
+    "activeSources": [
+      {
+        "name": "Google News · India Top & Trending",
+        "sourceType": "Google News",
+        "count": 18
+      },
+      {
+        "name": "Google News · Nation",
+        "sourceType": "Google News",
+        "count": 18
+      },
+      {
+        "name": "Google News · Business & Markets",
+        "sourceType": "Google News",
+        "count": 18
+      },
+      {
+        "name": "Google News · Technology",
+        "sourceType": "Google News",
+        "count": 18
+      },
+      {
+        "name": "Google News · Cricket & Sports",
+        "sourceType": "Google News",
+        "count": 18
+      },
+      {
+        "name": "Google News · Science",
+        "sourceType": "Google News",
+        "count": 18
+      },
+      {
+        "name": "Google News · World",
+        "sourceType": "Google News",
+        "count": 18
+      },
+      {
+        "name": "Newslaundry (Independent)",
+        "sourceType": "Independent",
+        "count": 2
+      },
+      {
+        "name": "The Hindu · National",
+        "sourceType": "Indian Press",
+        "count": 18
+      },
+      {
+        "name": "The Indian Express · India",
+        "sourceType": "Indian Press",
+        "count": 18
+      },
+      {
+        "name": "Mint · Business & Economy",
+        "sourceType": "Indian Press",
+        "count": 18
+      }
+    ]
+  }
+}
