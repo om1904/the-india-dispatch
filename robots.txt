@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://om1904.github.io/the-india-dispatch/sitemap.xml
+Sitemap: https://om1904.github.io/sitemap.xml
