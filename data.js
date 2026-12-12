@@ -531,3 +531,24 @@ window.DEFAULT_AD_CAMPAIGNS = {
     clicks: 512
   }
 };
+
+
+// Indian Newspapers & Official Reference Directory
+window.INDIAN_NEWSPAPERS = [
+  { name: "The Hindu", tag: "National · English", region: "South / All India", url: "https://www.thehindu.com/" },
+  { name: "The Indian Express", tag: "National · English", region: "West / All India", url: "https://indianexpress.com/" },
+  { name: "Times of India", tag: "National · English", region: "All India", url: "https://timesofindia.indiatimes.com/" },
+  { name: "Hindustan Times", tag: "National · English", region: "North / All India", url: "https://www.hindustantimes.com/" },
+  { name: "Mint", tag: "Business & Markets", region: "All India", url: "https://www.livemint.com/" },
+  { name: "The Economic Times", tag: "Finance & Industry", region: "West / All India", url: "https://economictimes.indiatimes.com/" },
+  { name: "Dainik Bhaskar", tag: "हिंदी दैनिक · Hindi", region: "North & Central", url: "https://www.bhaskar.com/" },
+  { name: "Amar Ujala", tag: "हिंदी दैनिक · Hindi", region: "North India", url: "https://www.amarujala.com/" },
+  { name: "Navbharat Times", tag: "हिंदी समाचार · Hindi", region: "Delhi-NCR / Mumbai", url: "https://navbharattimes.indiatimes.com/" },
+  { name: "BBC News हिंदी", tag: "Hindi World & India", region: "All India", url: "https://www.bbc.com/hindi" },
+  { name: "Deccan Herald", tag: "Regional · English", region: "South India", url: "https://www.deccanherald.com/" },
+  { name: "The Telegraph India", tag: "Regional · English", region: "East & Northeast", url: "https://www.telegraphindia.com/" },
+  { name: "The Tribune", tag: "Regional · English", region: "Punjab / Haryana / HP", url: "https://www.tribuneindia.com/" },
+  { name: "NDTV India", tag: "National Broadcast", region: "All India", url: "https://www.ndtv.com/" },
+  { name: "Press Information Bureau (PIB)", tag: "Official Govt. Releases", region: "New Delhi", url: "https://pib.gov.in/" },
+  { name: "PTI News", tag: "National Wire Agency", region: "All India", url: "https://www.ptinews.com/" }
+];
