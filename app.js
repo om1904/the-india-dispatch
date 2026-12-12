@@ -392,12 +392,28 @@
       .join("");
   }
 
+  window.handleVisualFallback = function handleVisualFallback(img) {
+    if (!img || !img.parentElement) return;
+    let palette = ["#0f172a", "#1e3a5f", "#f97316"];
+    try {
+      if (img.dataset.palette) palette = JSON.parse(img.dataset.palette);
+    } catch {
+      // use default
+    }
+    const motif = img.dataset.motif || "grid";
+    img.parentElement.innerHTML = window.createEditorialArt(palette, motif, img.alt || "");
+  };
+
   function renderArticleVisual(art) {
-    const fallbackSvg = window.createEditorialArt(art.palette, art.motif, art.title);
+    const palette = Array.isArray(art.palette) ? art.palette : ["#0f172a", "#1e3a5f", "#f97316"];
+    const motif = art.motif || "grid";
+    const fallbackSvg = window.createEditorialArt(palette, motif, art.title);
     if (!art.imageUrl) return fallbackSvg;
     return `
       <img src="${escapeHTML(art.imageUrl)}" alt="${escapeHTML(art.title)}" loading="lazy"
-        onerror="this.parentElement.innerHTML=window.createEditorialArt(${JSON.stringify(art.palette).replace(/"/g, "&quot;")}, '${escapeHTML(art.motif)}', '${escapeHTML(art.title)}');" />
+        data-palette="${escapeHTML(JSON.stringify(palette))}"
+        data-motif="${escapeHTML(motif)}"
+        onerror="window.handleVisualFallback(this)" />
     `;
   }
 
@@ -462,9 +478,12 @@
         <p class="story-deck">${escapeHTML(lead.deck)}</p>
         <div class="story-meta">
           <span>By <strong>${escapeHTML(lead.author)}</strong> · ${escapeHTML(lead.publishedAt)} · ${escapeHTML(lead.readTime)}</span>
-          <button type="button" class="save-mini-btn ${leadSaved ? "saved" : ""}" data-save-id="${lead.id}">
-            ${leadSaved ? "Saved ✓" : "Save"}
-          </button>
+          <span class="meta-actions">
+            <span class="read-more-chip">${lead.category === "Hindi" ? "पूरी खबर →" : "Full Story →"}</span>
+            <button type="button" class="save-mini-btn ${leadSaved ? "saved" : ""}" data-save-id="${lead.id}">
+              ${leadSaved ? "Saved ✓" : "Save"}
+            </button>
+          </span>
         </div>
       </article>
     `;
@@ -483,9 +502,12 @@
             <p>${escapeHTML(art.deck)}</p>
             <div class="story-meta">
               <span>${escapeHTML(art.author)} · ${escapeHTML(art.publishedAt)}</span>
-              <button type="button" class="save-mini-btn ${isSaved ? "saved" : ""}" data-save-id="${art.id}">
-                ${isSaved ? "Saved ✓" : "Save"}
-              </button>
+              <span class="meta-actions">
+                <span class="read-more-chip">${art.category === "Hindi" ? "पूरी खबर →" : "Full Story →"}</span>
+                <button type="button" class="save-mini-btn ${isSaved ? "saved" : ""}" data-save-id="${art.id}">
+                  ${isSaved ? "Saved ✓" : "Save"}
+                </button>
+              </span>
             </div>
           </article>
         `;
@@ -550,9 +572,12 @@
             <p>${escapeHTML(art.deck)}</p>
             <div class="story-meta">
               <span>${escapeHTML(art.author)} · ${escapeHTML(art.publishedAt)}</span>
-              <button type="button" class="save-mini-btn ${isSaved ? "saved" : ""}" data-save-id="${art.id}">
-                ${isSaved ? "Saved ✓" : "Save"}
-              </button>
+              <span class="meta-actions">
+                <span class="read-more-chip">${art.category === "Hindi" ? "पूरी खबर →" : "Full Story →"}</span>
+                <button type="button" class="save-mini-btn ${isSaved ? "saved" : ""}" data-save-id="${art.id}">
+                  ${isSaved ? "Saved ✓" : "Save"}
+                </button>
+              </span>
             </div>
           </div>
         </article>
@@ -624,38 +649,65 @@
   // ========================================================
   // ARTICLE READER MODAL
   // ========================================================
+  function ensureFullArticleParagraphs(art) {
+    const existing = Array.isArray(art.paragraphs) ? art.paragraphs.filter(Boolean) : [];
+    if (existing.length >= 3) return existing;
+    const isHindi = art.category === "Hindi" || /[\u0900-\u097F]/.test(art.title || "");
+    const baseText = existing[0] || art.deck || art.title;
+    return buildInHouseClientReport(art.title, baseText, art.category, isHindi);
+  }
+
   function openArticle(articleId) {
     const art = state.articles.find((a) => a.id === articleId);
-    if (!art) return;
+    if (!art) {
+      showToast("Story is refreshing — please select a headline again.");
+      return;
+    }
 
     state.activeArticleId = art.id;
     art.views = (art.views || 0) + 1;
     saveJSON(STORAGE_KEYS.ARTICLES, state.articles);
 
-    document.getElementById("reader-category").textContent = art.category;
-    document.getElementById("reader-title").textContent = art.title;
-    document.getElementById("reader-deck").textContent = art.deck;
-    document.getElementById("reader-meta").innerHTML = `By <strong>${escapeHTML(art.author)}</strong> (${escapeHTML(art.role || "Staff Writer")}) · ${escapeHTML(art.publishedAt)} · ${escapeHTML(art.readTime)}`;
-    document.getElementById("reader-hero-visual").innerHTML = renderArticleVisual(art);
+    const catEl = document.getElementById("reader-category");
+    const titleEl = document.getElementById("reader-title");
+    const deckEl = document.getElementById("reader-deck");
+    const metaEl = document.getElementById("reader-meta");
+    const visualEl = document.getElementById("reader-hero-visual");
+    const topEl = document.getElementById("reader-content-top");
+    const bottomEl = document.getElementById("reader-content-bottom");
 
-    const paragraphs = art.paragraphs || [];
+    if (catEl) catEl.textContent = art.category === "Hindi" ? "हिंदी न्यूज़ · Hindi" : art.category;
+    if (titleEl) titleEl.textContent = art.title;
+    if (deckEl) deckEl.textContent = art.deck || "";
+    if (metaEl) {
+      metaEl.innerHTML = `By <strong>${escapeHTML(art.author || "The India Dispatch Desk")}</strong> (${escapeHTML(art.role || "Staff Bureau")}) · ${escapeHTML(art.publishedAt || "Today")} · ${escapeHTML(art.readTime || "3 min read")}`;
+    }
+    if (visualEl) visualEl.innerHTML = renderArticleVisual(art);
+
+    const paragraphs = ensureFullArticleParagraphs(art);
     const splitIdx = Math.max(1, Math.ceil(paragraphs.length / 2));
-    document.getElementById("reader-content-top").innerHTML = paragraphs
-      .slice(0, splitIdx)
-      .map((p) => `<p>${escapeHTML(p)}</p>`)
-      .join("");
-    document.getElementById("reader-content-bottom").innerHTML = paragraphs
-      .slice(splitIdx)
-      .map((p) => `<p>${escapeHTML(p)}</p>`)
-      .join("");
+    if (topEl) {
+      topEl.innerHTML = paragraphs
+        .slice(0, splitIdx)
+        .map((p) => `<p>${escapeHTML(p)}</p>`)
+        .join("");
+    }
+    if (bottomEl) {
+      bottomEl.innerHTML = paragraphs
+        .slice(splitIdx)
+        .map((p) => `<p>${escapeHTML(p)}</p>`)
+        .join("");
+    }
 
     updateReaderFont();
     updateReaderSaveBtn();
     renderComments(art);
-    renderAllAdSlots(); // ensures in-article ad renders and increments impression
+    renderAllAdSlots();
     trackSlotImpression("in-article");
 
     openModal("article-modal");
+    const sheet = document.querySelector("#article-modal .modal-sheet");
+    if (sheet) sheet.scrollTop = 0;
   }
 
   function updateReaderFont() {
@@ -1308,10 +1360,19 @@
 
       state.articles.unshift(newArt);
       saveJSON(STORAGE_KEYS.ARTICLES, state.articles);
+      if (isHttpOrigin()) {
+        fetch("/api/stories", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(newArt)
+        }).catch(() => {});
+      }
       e.target.reset();
       closeModal("publish-modal");
       resetFilters();
-      showToast("Dispatch published live!");
+      showToast(`Published to ${cat} & Latest Dispatches!`);
+      const feedSection = document.getElementById("news-feed-grid");
+      if (feedSection) feedSection.scrollIntoView({ behavior: "smooth", block: "start" });
     });
 
     // Newsletter
