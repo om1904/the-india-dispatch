@@ -6,6 +6,7 @@ const crypto = require("node:crypto");
 const PORT = Number(process.env.PORT) || 3000;
 const ROOT = __dirname;
 const CACHE_FILE = path.join(ROOT, "live-news.json");
+const USER_STORIES_FILE = path.join(ROOT, "user-stories.json");
 const DEFAULT_SYNC_MINUTES = Math.max(1, Number(process.env.SYNC_INTERVAL_MINUTES) || 15);
 
 const MIME_TYPES = {
@@ -521,16 +522,34 @@ function scheduleNextSync() {
   }
 }
 
+function loadUserStories() {
+  try {
+    if (!fs.existsSync(USER_STORIES_FILE)) return [];
+    const data = JSON.parse(fs.readFileSync(USER_STORIES_FILE, "utf8"));
+    return Array.isArray(data) ? data : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveUserStory(story) {
+  const existing = loadUserStories();
+  existing.unshift(story);
+  fs.writeFileSync(USER_STORIES_FILE, JSON.stringify(existing.slice(0, 50), null, 2));
+}
+
 function getApiPayload() {
+  const userStories = loadUserStories();
+  const mergedArticles = [...userStories, ...syncState.articles];
   return {
     ok: true,
-    articles: syncState.articles,
+    articles: mergedArticles,
     trendingTopics: syncState.trendingTopics,
     meta: {
       lastUpdated: syncState.lastUpdated,
       nextSyncAt: syncState.nextSyncAt,
       syncIntervalMinutes: syncState.syncIntervalMinutes,
-      totalArticles: syncState.articles.length,
+      totalArticles: mergedArticles.length,
       activeSources: syncState.activeSources,
       errors: syncState.errors,
       isSyncing: syncState.isSyncing
@@ -573,6 +592,20 @@ async function handleRequest(req, res) {
     syncState.lastManualRefreshMs = now;
     const payload = await runNewsSync("manual");
     return sendJSON(res, 200, payload);
+  }
+
+  if (urlPath === "/api/stories" && req.method === "POST") {
+    const raw = await readRequestBody(req);
+    try {
+      const story = JSON.parse(raw || "{}");
+      if (!story.title || !story.deck) {
+        return sendJSON(res, 400, { ok: false, error: "Title and deck required" });
+      }
+      saveUserStory({ ...story, isUserSubmitted: true, timestamp: Date.now() });
+      return sendJSON(res, 200, getApiPayload());
+    } catch {
+      return sendJSON(res, 400, { ok: false, error: "Invalid JSON" });
+    }
   }
 
   if (urlPath === "/api/news/config" && req.method === "POST") {
